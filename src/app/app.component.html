@@ -1,0 +1,219 @@
+<header class="site-header">
+  <a class="brand" href="#" aria-label="TravelMind AI inicio">
+    <span class="brand-mark"><span>✳</span></span>
+    <span class="brand-name">travelmind<span>ai</span></span>
+  </a>
+
+  <button class="menu-toggle" type="button" (click)="mobileMenuOpen = !mobileMenuOpen" aria-label="Abrir menú">☰</button>
+  <nav class="main-nav" [class.open]="mobileMenuOpen">
+    <a href="#destinos" (click)="scrollTo('destinos')">Destinos</a>
+    <a href="#como-funciona" (click)="scrollTo('como-funciona')">Cómo funciona</a>
+    <a href="#asistente" (click)="scrollTo('asistente')">Asistente AI</a>
+    <a href="#laboratorio" (click)="scrollTo('laboratorio')">MongoDB</a>
+  </nav>
+  <button class="header-cta" (click)="scrollTo('asistente')">Planear mi viaje <span>↗</span></button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-image"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <div class="eyebrow light"><span class="live-dot"></span> TU PRÓXIMA HISTORIA COMIENZA AQUÍ</div>
+      <h1>Colombia te espera.<br><em>Vamos a descubrirla.</em></h1>
+      <p class="hero-copy">Encuentra lugares que te muevan, experiencias que te conecten y rutas hechas para ti. Tu aventura, con un poco de inteligencia.</p>
+      <div class="hero-actions">
+        <button class="button button-lime" (click)="scrollTo('destinos')">Explorar destinos <span>↗</span></button>
+        <button class="button button-glass" (click)="scrollTo('asistente')"><span class="play-icon">✦</span> Hablar con la AI</button>
+      </div>
+      <div class="hero-proof">
+        <div class="avatar-stack"><span>J</span><span>M</span><span>A</span><span>+</span></div>
+        <div><strong>Tu próxima aventura, más cerca</strong><small>Inspiración local para viajeros curiosos</small></div>
+      </div>
+    </div>
+    <div class="hero-note"><span class="note-icon">✳</span><span><b>Hecho para explorar</b><small>Colombia, a tu manera</small></span></div>
+    <div class="hero-bottom-label"><span>04° 35' N · 74° 04' W</span><span>BOGOTÁ, COLOMBIA</span></div>
+  </section>
+
+  <section class="intro section-wrap" id="como-funciona">
+    <div class="intro-heading">
+      <div class="eyebrow"><span class="eyebrow-line"></span> MÁS QUE UN DESTINO</div>
+      <h2>Un país. Mil formas<br>de <em>sentirlo.</em></h2>
+    </div>
+    <div class="intro-copy">
+      <p>Desde montañas que tocan las nubes hasta playas escondidas en el Caribe, Colombia tiene una historia distinta en cada rincón.</p>
+      <p class="muted">TravelMind AI te ayuda a encontrar la tuya con recomendaciones pensadas para tus intereses.</p>
+      <a class="text-link" href="#asistente" (click)="scrollTo('asistente')">Conoce a tu copiloto <span>↗</span></a>
+    </div>
+    <div class="stat-card"><span class="stat-icon">✳</span><strong>6</strong><span>destinos para inspirarte</span><small>Y muchos más por descubrir</small></div>
+  </section>
+
+  <section class="destinations-section" id="destinos">
+    <div class="section-wrap">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> TU PRÓXIMA ESCAPADA</div>
+          <h2>Lugares que se<br><em>quedan contigo.</em></h2>
+        </div>
+        <p class="section-description">Una selección para empezar a soñar. Encuentra tu lugar favorito y deja que la aventura tome forma.</p>
+      </div>
+
+      <div class="discovery-tools">
+        <label class="search-box">
+          <span class="search-icon">⌕</span>
+          <input type="search" [ngModel]="searchTerm" (ngModelChange)="onSearchChange($event)" placeholder="Busca un lugar, región o experiencia..." aria-label="Buscar destinos">
+          <kbd>⌕</kbd>
+        </label>
+        <div class="category-pills" aria-label="Filtrar por categoría">
+          <button *ngFor="let category of categories" type="button" [class.active]="activeCategory === category" (click)="setCategory(category)">{{ category }}</button>
+        </div>
+        <div class="date-filters">
+          <label>Desde
+            <input type="date" [ngModel]="fechaDesde" (ngModelChange)="fechaDesde = $event; onFechaChange()" aria-label="Fecha desde">
+          </label>
+          <label>Hasta
+            <input type="date" [ngModel]="fechaHasta" (ngModelChange)="fechaHasta = $event; onFechaChange()" aria-label="Fecha hasta">
+          </label>
+          <small *ngIf="lastSearchOp">Operación MongoDB: {{ lastSearchOp }}</small>
+        </div>
+      </div>
+
+      <div class="destination-grid" *ngIf="filteredDestinations.length; else emptyState">
+        <article class="destination-card" *ngFor="let destination of filteredDestinations; trackBy: trackById">
+          <div class="destination-photo">
+            <img [src]="destination.image" [alt]="destination.name" loading="lazy">
+            <span class="destination-tag">{{ destination.tag }}</span>
+            <button class="save-button" [class.saved]="savedIds.has(destination.id)" (click)="toggleSaved(destination.id)" [attr.aria-label]="savedIds.has(destination.id) ? 'Quitar de guardados' : 'Guardar destino'">{{ savedIds.has(destination.id) ? '♥' : '♡' }}</button>
+          </div>
+          <div class="destination-body">
+            <div class="destination-meta"><span>{{ destination.emoji }} {{ destination.category }}</span><span>◷ {{ destination.duration }}</span></div>
+            <h3>{{ destination.name }}</h3>
+            <div class="destination-region">{{ destination.region }}</div>
+            <p>{{ destination.description }}</p>
+            <button class="destination-link" (click)="exploreDestination(destination)">Descubrir destino <span>↗</span></button>
+          </div>
+        </article>
+      </div>
+      <ng-template #emptyState>
+        <div class="empty-state"><span>⌕</span><h3>No encontramos ese destino</h3><p>Prueba con otra búsqueda o categoría.</p><button class="text-link" (click)="resetFilters()">Ver todos los destinos ↗</button></div>
+      </ng-template>
+
+      <div class="destination-footer"><span><b>{{ filteredDestinations.length }}</b> destinos para inspirarte</span><span class="footer-note">Las mejores historias empiezan con curiosidad <span>✳</span></span></div>
+    </div>
+  </section>
+
+  <section class="assistant-section" id="asistente">
+    <div class="assistant-orb orb-one"></div><div class="assistant-orb orb-two"></div>
+    <div class="assistant-layout section-wrap">
+      <div class="assistant-copy">
+        <div class="eyebrow light"><span class="live-dot"></span> TU COPILOTO DE VIAJE</div>
+        <h2>Tu curiosidad.<br>Nuestra <em>inteligencia.</em></h2>
+        <p>Cuéntale a TravelMind qué te gusta, cuánto tiempo tienes o qué sueñas con conocer. Empieza con una pregunta y construye tu próxima aventura.</p>
+        <div class="assistant-benefits">
+          <div><span class="benefit-icon">✳</span><span><b>Recomendaciones con contexto</b><small>Respuestas orientadas a tu pregunta.</small></span></div>
+          <div><span class="benefit-icon">⌁</span><span><b>Ideas para tu itinerario</b><small>Organiza destinos y experiencias.</small></span></div>
+          <div><span class="benefit-icon">⌕</span><span><b>Explora a tu ritmo</b><small>Tú eliges el rumbo del viaje.</small></span></div>
+        </div>
+        <div class="demo-note"><span class="demo-dot"></span> {{ backendNote }}</div>
+      </div>
+
+      <div class="chat-card">
+        <div class="chat-header">
+          <div class="chat-avatar">✳</div>
+          <div class="chat-title"><b>TravelMind <span>AI</span></b><small><span class="online-dot"></span> Tu asistente de Colombia</small></div>
+          <button class="chat-more" aria-label="Opciones">···</button>
+        </div>
+        <div class="chat-context"><span>✦</span> ASISTENTE DE VIAJES · COLOMBIA</div>
+        <div class="chat-messages" aria-live="polite">
+          <div class="message-row" *ngFor="let message of messages" [class.user-row]="message.role === 'user'">
+            <div class="message-avatar" *ngIf="message.role === 'assistant'">✳</div>
+            <div class="message-bubble" [class.user-bubble]="message.role === 'user'">
+              <p>{{ message.text }}</p>
+              <div class="source-list" *ngIf="message.sources?.length">
+                <small>Fuentes consultadas</small>
+                <span *ngFor="let source of message.sources">↗ {{ source }}</span>
+              </div>
+            </div>
+          </div>
+          <div class="message-row" *ngIf="chatLoading">
+            <div class="message-avatar">✳</div>
+            <div class="message-bubble typing"><span></span><span></span><span></span> <small>Buscando ideas...</small></div>
+          </div>
+        </div>
+        <div class="suggestion-area" *ngIf="messages.length === 1">
+          <small>PRUEBA PREGUNTANDO</small>
+          <button (click)="askSuggestion('¿Qué puedo hacer en el Eje Cafetero en 3 días?')">☕ Un plan por el Eje Cafetero <span>↗</span></button>
+          <button (click)="askSuggestion('Busco destinos de playa y naturaleza en Colombia')">🏝️ Playas y naturaleza <span>↗</span></button>
+          <button (click)="askSuggestion('¿Qué destino recomiendas para viajar con poco presupuesto?')">✧ Viajar con poco presupuesto <span>↗</span></button>
+        </div>
+        <form class="chat-composer" (ngSubmit)="sendMessage()">
+          <input name="chatInput" [(ngModel)]="chatInput" placeholder="Escribe tu pregunta aquí..." [disabled]="chatLoading" aria-label="Escribe tu pregunta">
+          <button type="submit" [disabled]="!chatInput.trim() || chatLoading" aria-label="Enviar pregunta">↗</button>
+        </form>
+        <div class="chat-disclaimer">TravelMind AI puede equivocarse. Verifica datos importantes antes de viajar.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lab-section" id="laboratorio">
+    <div class="section-wrap">
+      <div class="section-top">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> ENTREGA 1 · MONGODB</div>
+          <h2>Esquema, historial<br>y <em>chunks.</em></h2>
+        </div>
+        <p class="section-description">Vista del cluster Atlas: validadores, índices, historial embebido del usuario demo y fragmentos con estrategia de chunking.</p>
+      </div>
+      <div class="lab-tabs">
+        <button type="button" [class.active]="labTab === 'esquema'" (click)="setLabTab('esquema')">Esquema</button>
+        <button type="button" [class.active]="labTab === 'historial'" (click)="setLabTab('historial')">Historial</button>
+        <button type="button" [class.active]="labTab === 'chunks'" (click)="setLabTab('chunks')">Chunks</button>
+      </div>
+
+      <div class="lab-panel" *ngIf="labTab === 'esquema'">
+        <article class="lab-card" *ngFor="let col of schemaCollections">
+          <h3>{{ col.coleccion }}</h3>
+          <p>Índices en Atlas</p>
+          <ul>
+            <li *ngFor="let idx of col.indices">{{ idx }}</li>
+          </ul>
+          <small>{{ col.validator ? 'Schema validation activa' : 'Sin validador' }}</small>
+        </article>
+        <p class="lab-empty" *ngIf="!schemaCollections.length">El esquema se carga desde GET /esquema cuando la API está activa.</p>
+      </div>
+
+      <div class="lab-panel lab-history" *ngIf="labTab === 'historial'">
+        <p class="lab-user" *ngIf="historyUser"><b>{{ historyUser }}</b> · {{ historyEmail }}</p>
+        <ul>
+          <li *ngFor="let item of historyItems">
+            <span>{{ item.endpoint }}</span>
+            <strong>{{ item.pregunta }}</strong>
+            <small>{{ item.fecha | date:'short' }}</small>
+          </li>
+        </ul>
+        <p class="lab-empty" *ngIf="!historyItems.length">Aún no hay consultas registradas. Busca un destino o usa el asistente.</p>
+      </div>
+
+      <div class="lab-panel" *ngIf="labTab === 'chunks'">
+        <article class="lab-card">
+          <h3>{{ chunkStrategy }}</h3>
+          <p>Estrategia sembrada en Entrega 1</p>
+          <strong class="lab-stat">{{ chunkCount }}</strong>
+          <small>chunks sin embedding visible (384 dimensiones en Atlas)</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing section-wrap">
+    <div class="closing-mark">✳</div>
+    <div><div class="eyebrow">EL VIAJE ES TUYO</div><h2>Sal a descubrir lo <em>extraordinario.</em></h2></div>
+    <button class="button button-dark" (click)="scrollTo('destinos')">Encuentra tu destino <span>↗</span></button>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="brand footer-brand" href="#"><span class="brand-mark"><span>✳</span></span><span class="brand-name">travelmind<span>ai</span></span></a>
+  <span>Diseñado para viajeros curiosos, hecho con amor por Colombia.</span>
+  <span class="footer-country">COLOMBIA <span>✳</span> 2026</span>
+</footer>

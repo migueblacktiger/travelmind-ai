@@ -1,0 +1,7 @@
+:root { --green:#173f32; --lime:#d8f77a; --ink:#203a2b; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:25px; }
+body { margin:0; background:#fbfaf6; font-family:'DM Sans',sans-serif; -webkit-font-smoothing:antialiased; }
+button,input { font:inherit; }
+button:focus-visible,a:focus-visible,input:focus-visible { outline:3px solid #9bbf70; outline-offset:3px; }
+::selection { background:#d8f77a; color:#173f32; }

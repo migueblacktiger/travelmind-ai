@@ -1,0 +1,12 @@
+services:
+  mongo:
+    image: mongo:7.0
+    container_name: travelmind-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - travelmind_mongo:/data/db
+    command: ["mongod", "--bind_ip_all"]
+
+volumes:
+  travelmind_mongo:
