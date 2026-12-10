@@ -1,12 +1,18 @@
+# Opción B de la rúbrica: MongoDB local.
+# Se usa la imagen mongodb-atlas-local porque incluye Atlas Vector Search ($vectorSearch) y Atlas Search,
+# algo que el mongod 7.0 "pelado" no trae. Con esa imagen los índices de create-vector-indexes.js funcionan igual que en Atlas.
+#
+#   docker compose up -d
+#   MONGODB_URI=mongodb://127.0.0.1:27017/travelmind?directConnection=true   (en .env)
 services:
   mongo:
-    image: mongo:7.0
+    image: mongodb/mongodb-atlas-local:latest
     container_name: travelmind-mongo
     ports:
       - "27017:27017"
     volumes:
-      - travelmind_mongo:/data/db
-    command: ["mongod", "--bind_ip_all"]
+      - mongo-data:/data/db
+    restart: unless-stopped
 
 volumes:
-  travelmind_mongo:
+  mongo-data:

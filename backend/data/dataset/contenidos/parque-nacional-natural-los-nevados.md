@@ -1,0 +1,11 @@
+resumen: Parque de casi 600 km² que reúne los nevados del Ruiz, Tolima, Santa Isabel, El Cisne y Quindío, con páramos, lagunas y fauna de alta montaña.
+---
+El Parque Nacional Natural Los Nevados abarca casi seiscientos kilómetros cuadrados de la cordillera Central, entre los departamentos de Caldas, Risaralda, Tolima y Quindío. En su interior se encuentran los nevados del Ruiz, Tolima, Santa Isabel, El Cisne y Quindío, además del Paramillo de Santa Rosa. Por sus senderos se llega a lugares como la laguna del Otún y a diferentes ecosistemas de bosque andino, páramo y glaciar, que cambian rápidamente con la altitud.
+
+Es un sitio muy apreciado para observar fauna de alta montaña. Allí viven venados, dantas de páramo, aves y otras especies que se concentran en este parque. Entre las aves se destacan el periquito de los nevados, la cotorra, el cóndor andino, el tororoi de Miller, el pato andino, los pericos paramunos y distintas especies de colibrí. La mejor hora para verlas es temprano, cuando el viento y las nubes todavía no han bajado.
+
+Aunque se puede ingresar al parque desde varios departamentos, las condiciones de acceso al Volcán Nevado del Ruiz han cambiado con el tiempo por la actividad volcánica, y en el momento de la guía de referencia la única entrada autorizada para visitarlo era Las Brisas. Antes de organizar el viaje, hay que consultar el estado actual del volcán y de los accesos con Parques Nacionales y con los operadores autorizados.
+
+Para llegar al sector del Nevado del Ruiz por Las Brisas, se sale de Manizales hacia la vía a La Esperanza y se continúa hasta la entrada, en un recorrido de aproximadamente una hora y cincuenta minutos. En esa vía hay paisajes de páramo con frailejones, y el frío aumenta de forma notable a medida que se asciende, así que conviene ir abrigado desde el principio.
+
+La altitud supera los cuatro mil metros en muchos puntos, de modo que el mal de altura es un riesgo real. Se aconseja dormir una noche en Manizales antes de subir, beber agua, moverse despacio y regresar si aparecen dolor de cabeza fuerte, mareo o náuseas. Hay que llevar ropa térmica, impermeable, guantes, gafas oscuras y protector solar, y no salirse de los senderos para no dañar los frailejones.

@@ -1,0 +1,11 @@
+resumen: Isla del Caribe de mar de siete colores: buceo en Bahía Sardina, Johnny Cay, el Acuario, manglares de Old Point y cultura raizal.
+---
+San Andrés, en el extremo noroccidental de Colombia, es una isla conocida por tener el mar más cristalino del país. Las arenas blancas del fondo permiten que el sol rebote y le dé distintas tonalidades al agua, por lo que se la llama el mar de los siete colores. Forma parte del archipiélago de San Andrés, Providencia y Santa Catalina, declarado reserva de biosfera por la Unesco, y su población raizal conserva su propia cultura, con un criollo sanandresano que se oye por todas partes.
+
+Bahía Sardina es uno de los puntos donde se aprecia con claridad esa arena blanca. Allí se puede bucear entre tres y cinco metros de profundidad, entre corales con gran diversidad de peces. Según expertos en buceo, San Andrés es uno de los destinos más amigables para quienes comienzan, porque las condiciones del mar permiten bucear con más facilidad que en otros lugares del país.
+
+Johnny Cay es un cayo cercano a la isla, famoso por sus playas blancas y por su oferta de comidas, bebidas y planes. En sus inmediaciones es posible avistar fauna marina como mantarrayas. Por otro lado, el Acuario es un islote al oriente donde se concentra mucha fauna marina, con tiburones nodriza, tortugas, rayas y múltiples especies de peces, y donde es posible hacer snorkel o careteo.
+
+Al oriente de la isla también está el Parque Regional de Mangle Old Point, un lugar ideal para recorrer en kayak. La comunidad administra el turismo y sus guías llevan a los visitantes entre los manglares, donde viven cangrejos, iguanas, lagartos y aves endémicas y migratorias. Los recorridos duran alrededor de dos horas, y también existe la posibilidad de hacer snorkel.
+
+Desde Bogotá son un poco más de dos horas en avión. Los turistas deben tramitar el ingreso a la isla, con una tarjeta de turismo y el pago correspondiente, por lo que conviene consultar los requisitos vigentes antes de viajar. Las lanchas a Johnny Cay salen del puerto o de la marina cerca de la zona hotelera, y en taxi o automóvil se llega a Old Point. Hay que usar protectores solares biodegradables y no tocar los corales.

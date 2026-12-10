@@ -1,0 +1,11 @@
+resumen: Laguna de Sonso, a wetland in the upper Cauca River basin near Buga, a top birdwatching spot with about 160 species and Valle del Cauca's largest marsh.
+---
+Laguna de Sonso is a wetland in the upper basin of the Cauca River, close to the city of Guadalajara de Buga, in Valle del Cauca. It is regarded as the largest wetland of the Cauca valley and one of the best places in the department for birdwatching. It is a protected nature reserve, and its mix of open water, marshes and patches of trees makes it an important refuge for resident and migratory birds.
+
+The reserve combines two different environments, the lagoon itself and the wooded areas around it, which allows visitors to see waterbirds in the morning and forest species in the shade. Around one hundred and sixty species have been recorded, including herons, ibises, ducks, kingfishers and birds of prey, along with caimans, turtles and other animals that live in the marshes. The best time to visit is early in the morning, when activity is highest and the air is cooler.
+
+Sonso is easy to combine with other places near Buga. The city is known for its Basilica of the Lord of Miracles, a major pilgrimage site, and for colonial streets and buildings that are more than four centuries old. From Buga it is also possible to reach Lake Calima, forest reserves and haciendas in the surrounding hills. For a full day, many visitors spend the morning in the wetland and the afternoon exploring the old centre.
+
+To get to the lagoon, take the road from Buga towards Mediacanoa and look for a turn on the left roughly two hundred and fifty metres before the bridge over the Cauca River, in a sector known as Puerto Bertín. From there an unpaved road leads to the entrance. Because the track can become muddy after heavy rain, a taxi or a hired vehicle is more practical than a regular car in the wet season.
+
+Bring binoculars, a hat, sunscreen, insect repellent and water, and wear light long sleeves and closed shoes. Walk quietly, stay on the marked paths and avoid playing music or feeding animals. Local guides can greatly improve the experience by identifying birds by sight and sound, and visiting with them supports the people who protect the wetland.

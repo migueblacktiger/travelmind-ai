@@ -1,8 +1,6 @@
 node_modules/
-.angular/
 dist/
+.angular/
 .env
-backend/.env
-backend/data/
-*.log
-.DS_Store
+.env.*
+!.env.example

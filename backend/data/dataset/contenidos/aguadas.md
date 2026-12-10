@@ -1,0 +1,11 @@
+resumen: Pueblo patrimonio del norte de Caldas, con centro histórico monumento nacional desde 1982, arquitectura colonial y la tradición del sombrero aguadeño.
+---
+Aguadas se encuentra en el norte de Caldas, en un territorio de montaña a más de dos mil metros de altitud, y es uno de los pueblos patrimonio de Colombia. Su centro histórico fue declarado monumento nacional en 1982 por la conservación de su trazado y de sus construcciones, que reflejan el estilo de la época colonial y de la colonización antioqueña. Caminar por sus calles inclinadas es una invitación a observar balcones, aleros y fachadas de colores.
+
+La historia del lugar es anterior a la llegada de los españoles: la zona estuvo habitada por pueblos indígenas durante el periodo prehispánico. Con la Colonia se construyó una población con arquitectura característica, que hasta hoy mantiene un trazado muy fiel a ese estilo. El Pueblito Viejo, un conjunto de casas con estructuras de madera y diseños tradicionales, y la iglesia de San Antonio de Arma son algunos de los lugares por los que Aguadas fue incluida en la lista de pueblos patrimonio.
+
+Aguadas es también conocida por el sombrero aguadeño, un sombrero tejido a mano con fibra de palma de iraca que se ha convertido en símbolo de la región. Los talleres artesanales permiten ver cómo se trenza, se moldea y se termina cada pieza, y comprarlo directamente a los tejedores es una forma de apoyar un oficio tradicional que corre el riesgo de perderse si no hay nuevas generaciones que lo aprendan.
+
+Para llegar desde Manizales hay que tomar la vía hacia Neira y seguir hacia el norte hasta el municipio, en un recorrido que usualmente dura tres horas y media. Es un trayecto de curvas por la cordillera, con paisajes cafeteros y de neblina, por lo que se recomienda salir temprano, manejar con precaución y verificar el estado de la vía en temporada de lluvias.
+
+El clima es fresco y las nubes bajan con frecuencia por las tardes, así que lo más cómodo es llevar abrigo, impermeable y calzado antideslizante para las calles empinadas. Es un destino de ritmo lento, ideal para pasar una o dos noches, tomar café en la plaza y conversar con los habitantes sobre la historia del pueblo y sus tradiciones de artesanía y de fiesta.

@@ -1,0 +1,11 @@
+resumen: Destino ecoturístico del Chocó con ballenas jorobadas, selva, playas para careteo y acceso al Parque Utría, sin carretera: solo por aire o mar.
+---
+Bahía Solano es uno de los destinos ecoturísticos más demandados de Colombia, no solo porque entre julio y octubre se pueden ver ballenas jorobadas, sino porque conserva paisajes de selva virgen y distintas playas para caretear y observar especies marinas. Está en la costa pacífica del Chocó, rodeada de montaña y mar, y es un lugar donde las lluvias y la humedad alimentan una vegetación espesa y verde todo el año.
+
+Desde Bahía Solano también se llega al Parque Nacional Natural Ensenada de Utría, una de las zonas de cría de ballenas jorobadas más importantes del Pacífico, donde los ballenatos aprenden a dar sus primeros coletazos. En el parque hay manglares, arrecifes coralinos y más de diez mil hectáreas de océano, además de senderos entre el bosque, miradores y centros de interpretación. Las visitas se hacen siempre con guías y siguiendo reglas estrictas para no perturbar a los animales.
+
+Muy cerca se encuentra El Valle, un pueblo afrodescendiente con playas largas como Almejal y Larga, que son conocidas por el surf y por ser lugares donde anidan las tortugas marinas en ciertas épocas. En los alrededores hay cascadas, como la del Tigre, y senderos por selva donde se escuchan monos y aves. En los pueblos, los visitantes pueden probar la comida del Pacífico, como el encocado de pescado, y conversar con familias que ofrecen hospedaje.
+
+Bahía Solano no tiene vía terrestre de acceso por las condiciones topográficas de la zona. Se puede llegar en avión desde Quibdó, Medellín, Cali y Bogotá, o en barco o lancha rápida desde Buenaventura, en el Valle del Cauca, un trayecto largo cuya duración depende del mar. Los vuelos pueden retrasarse por el clima, de modo que conviene dejar días de margen antes de conexiones internacionales.
+
+Se recomienda llevar ropa de secado rápido, impermeable, repelente, protector solar y efectivo, porque los cajeros son escasos. Las operaciones de observación de ballenas deben contratarse con operadores autorizados, que mantienen la distancia reglamentaria y limitan el número de embarcaciones. Evitar los plásticos de un solo uso es especialmente importante en una zona donde la recolección de residuos es limitada.

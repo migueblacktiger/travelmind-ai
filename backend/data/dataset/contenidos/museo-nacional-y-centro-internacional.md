@@ -1,0 +1,11 @@
+resumen: Zona de Bogotá con el Museo Nacional, las Torres del Parque de Salmona, galerías de La Macarena y la plaza de mercado La Perseverancia.
+---
+El Centro Internacional de Bogotá fue el primer sector financiero de la capital y todavía alberga algunos de los edificios más altos de la ciudad. Pero es también una zona de arquitectura singular y de cultura, que combina rascacielos de mediados del siglo veinte con joyas como las Torres del Parque, un complejo residencial diseñado por el arquitecto Rogelio Salmona que rodea la plaza de toros La Santamaría. Todo está a un lado del Planetario de Bogotá y muy cerca del Museo Nacional.
+
+El Museo Nacional de Colombia es uno de los más antiguos e importantes del país, y recorre en sus salas la historia, el arte y las culturas del territorio, desde los pueblos originarios hasta la actualidad. En los últimos años ha desarrollado programas para incluir las voces de los jóvenes en su narrativa, con audioguías, talleres y música. Es una visita recomendable para quien quiere entender el contexto antes de recorrer otras regiones.
+
+A pocos pasos se encuentra el barrio La Macarena, mayoritariamente residencial pero muy conocido por su variedad de galerías de arte, restaurantes y bares, que lo convierten en un buen sitio para una tarde tranquila. Un poco más allá está la plaza de mercado La Perseverancia, que lleva el nombre del tradicional barrio obrero contiguo y reúne puestos de comida de distintas regiones, entre ellos un ajiaco que tiene fama de ser uno de los mejores de la ciudad.
+
+El Centro Internacional se ubica entre las calles veintiséis y treinta y nueve, y entre la carrera Séptima y la avenida Caracas. Llegar es fácil en taxi o en buses del sistema integrado de transporte público, y varias rutas paran cerca del Museo Nacional, sobre la carrera Séptima, en el corazón de la zona. Quienes prefieren caminar pueden enlazar la visita con el recorrido por La Candelaria.
+
+Se aconseja revisar con antelación los horarios y las exposiciones temporales de los museos, que cambian durante el año, y destinar al menos medio día solo al Museo Nacional. Como en cualquier zona céntrica de una gran ciudad, conviene cuidar los objetos personales y moverse con atención al caer la noche. El clima de Bogotá es fresco todo el año, de modo que una chaqueta ligera resulta útil incluso en días soleados.

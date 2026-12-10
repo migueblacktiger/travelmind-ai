@@ -1,0 +1,11 @@
+resumen: Parque Nacional Natural Old Providence McBean Lagoon, en el nororiente de Providencia: manglar, laguna, arrecife, cayo Cangrejo y fauna marina del Caribe insular.
+---
+En la costa nororiental de la isla de Providencia se extiende un parque pequeño en superficie pero muy valioso por lo que protege. El Parque Nacional Natural Old Providence McBean Lagoon, creado en la década de los noventa, reúne en pocos kilómetros cuadrados un manglar bien conservado, una laguna interior, playas, pastos marinos y un sector del arrecife de barrera que rodea la isla. Esa combinación permite ver en un solo recorrido cómo se conectan los ecosistemas tropicales del mar Caribe.
+
+El manglar es el protagonista de tierra firme. Sus raíces aéreas sostienen la orilla, filtran sedimentos y sirven de guardería para peces jóvenes, camarones y cangrejos. Una pasarela de madera atraviesa parte del bosque y permite observarlo sin pisar el barro, mientras garzas, fragatas y pelícanos se mueven entre las ramas. En ciertas épocas del año, cuando los cangrejos negros bajan hacia el mar a reproducirse, la fauna se ve con una intensidad poco común en otros destinos.
+
+Frente a la costa está Cayo Cangrejo, un islote de arena con una pequeña colina desde la cual se mira la barrera coralina. Los operadores de la isla lo incluyen en paseos en lancha con parada de snorkel, y las aguas calmas y claras lo hacen apropiado para quienes se inician. Allí se ven peces loro, pargos, rayas pequeñas y corales de colores, y con suerte alguna tortuga que se acerca a alimentarse. El área es zona protegida, por lo que no se puede pescar ni recolectar conchas.
+
+Para entrar se coordina con el equipo del parque y con guías raizales, que conocen las rutas y explican el significado cultural de cada lugar. Este acompañamiento resulta valioso porque el territorio es también un espacio de uso tradicional de pescadores y familias de la isla.
+
+Para el viaje basta con ropa ligera, sandalias que se puedan mojar, repelente, protector solar compatible con ecosistemas marinos y una botella reutilizable. Se pide no dejar residuos, no tocar los corales ni pararse sobre ellos y mantener distancia de los animales. Después del paso del huracán Iota, algunas instalaciones han cambiado, de modo que es prudente confirmar con anticipación qué senderos y servicios están habilitados.

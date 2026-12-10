@@ -1,0 +1,11 @@
+resumen: Ensenada de Utría National Natural Park on Colombia's Pacific coast, between Nuquí and Bahía Solano, known for humpback whales, mangroves and coral reefs.
+---
+Ensenada de Utría National Natural Park protects a sheltered bay on the Pacific coast of Chocó, between the towns of Nuquí and Bahía Solano. It belongs to the Chocó biogeographic region, one of the wettest and most biodiverse areas on Earth, and combines rainforest, mangroves, coral reefs, rocky shores and open ocean in a protected area that includes more than ten thousand hectares of sea.
+
+The inlet is best known as a nursery for humpback whales. Every year, between roughly July and October, females travel thousands of kilometres from the Southern Hemisphere to give birth and nurse their calves in these warm, calm waters. Visitors can watch them from licensed boats that follow strict distance rules, and the guides explain how to behave so that the animals are not disturbed. Seeing a calf practise its first tail slaps is the moment many travellers remember most.
+
+On land, short trails lead through humid forest, mangrove channels and beaches. Visitors can see birds, crabs, small reptiles and, with patience, monkeys, and coral reefs near the coast allow for careful snorkelling when visibility is good. A visitor centre, run in coordination with the local Afro-Colombian and Emberá communities, offers information about the park and about the cultural importance of the area for the people who live around it.
+
+There is no road to this part of the coast, so everything is organised by air or sea. Most travellers fly to Nuquí or Bahía Solano from Quibdó, Medellín or other cities and then take a motorised boat to the park, a trip of a few dozen minutes, depending on the sea. Entry normally goes through authorised operators or lodges, who handle permits, guides and transport.
+
+The climate is hot, humid and rainy, so bring a rain jacket, quick-drying clothes, insect repellent and reef-safe sunscreen. Flights and boat trips may be delayed by weather, so leave a margin of a day or two in your itinerary. Please follow all park rules: keep your distance from whales, do not touch corals, avoid single-use plastics and carry out your waste.

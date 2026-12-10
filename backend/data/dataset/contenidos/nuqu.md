@@ -1,0 +1,11 @@
+resumen: Municipio costero del Chocó pionero en turismo comunitario, con ballenas jorobadas de julio a noviembre, el parque Utría y cultura afro del Pacífico.
+---
+Nuquí es uno de los municipios que más se destacan en Colombia por la gestión de iniciativas de turismo comunitario. Un ejemplo es el trabajo de Josefina Klinger, la colombiana que ganó el premio Mujeres de Coraje en 2022 por crear una iniciativa de gestión territorial a través del turismo. Además de ella, muchas otras personas del municipio, varias de ellas mujeres, ofrecen alojamiento y experiencias relacionadas con la preservación de la cultura afro del Pacífico y de la biodiversidad del territorio.
+
+Nuquí es un municipio costero compuesto por siete corregimientos, casi todos bañados por el mar y los manglares del Pacífico, en una de las regiones más lluviosas del planeta. Entre julio y noviembre, las ballenas jorobadas visitan sus costas, y existe una oferta turística amplia para el avistamiento de estos mamíferos en lanchas con operadores locales. Otros atractivos son las playas de arena oscura, las cascadas en la selva y los termales de Jurubirá, a los que se llega en lancha y caminando.
+
+Dentro de la jurisdicción de Nuquí, junto con Bahía Solano, se encuentra el Parque Nacional Natural Utría, una de las zonas de mayor biodiversidad del Chocó biogeográfico, que hace del municipio un destino de turismo de naturaleza. Los recorridos incluyen caminatas por bosques húmedos, paseos entre manglares y observación de aves, tortugas y peces de arrecife, siempre con guías de las comunidades.
+
+La cultura afrodescendiente está presente en la mayoría de actividades que la comunidad ofrece a los turistas. Desde presentaciones de alabaos y cantos del Pacífico hasta muestras gastronómicas de la cocina tradicional, preparada sobre todo con pescado y mariscos, pues la pesca es una de las principales actividades económicas.
+
+Por avión se puede llegar a Nuquí desde Quibdó en vuelos de unos cuarenta minutos, y también hay conexiones desde Medellín. Existen opciones para llegar por mar desde Bahía Solano o desde Buenaventura en botes motorizados. Se recomienda llevar impermeable, ropa de secado rápido, repelente y efectivo, y reservar con anticipación, porque los cupos en los alojamientos comunitarios son limitados y las lluvias pueden alterar los itinerarios.

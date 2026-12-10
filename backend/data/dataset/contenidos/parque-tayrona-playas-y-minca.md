@@ -1,0 +1,11 @@
+resumen: Parque nacional con más de treinta playas y senderos junto a Santa Marta, y Minca, en la Sierra Nevada, con pozos, cascadas y rutas de ciclismo.
+---
+El Parque Nacional Natural Tayrona está a unos treinta y cuatro kilómetros de Santa Marta y es uno de los grandes atractivos del Magdalena. Reúne más de treinta playas de características y accesos muy distintos, un extenso terreno apto para el senderismo y el avistamiento de aves, y una gran variedad de fauna, que incluye monos, iguanas, zorros y aves selváticas. En el país hay varias decenas de parques nacionales naturales abiertos al público, y este es de los más visitados.
+
+Algunas de las playas más conocidas son Cabo San Juan del Guía, La Piscina, Bahía Concha y Bahía Gayraca, estas últimas ideales para practicar snorkel y buceo por sus aguas tranquilas y fondos con corales. Otras playas, como Arrecifes, tienen corrientes peligrosas y no se recomiendan para nadar, así que se debe prestar atención a la señalización del parque y a las indicaciones de los guardaparques.
+
+Otro de los destinos más atractivos de la zona es Minca, un corregimiento en las montañas de la Sierra Nevada de Santa Marta, cuya reserva natural alberga el Pozo Azul y las cascadas de Marinka. Es un lugar fresco, con plantaciones de café y cacao, hostales entre el bosque y miradores. Algunos eventos de ciclismo, conocidos como Gran Fondo, ofrecen recorridos desde los que se divisan las montañas de la Sierra.
+
+Para llegar al parque se puede tomar un bus de transporte público desde Santa Marta. Tiene tres entradas, pero la más cercana a las zonas de camping es la de Zaino, y el trayecto dura aproximadamente cuarenta y cinco minutos. Dentro del parque se pueden contratar guías para comenzar la caminata, y las playas se recorren una a una a pie. A Minca se llega en bus de la cooperativa local o por la vía de Minca desde Santa Marta, en vehículo particular.
+
+El parque cierra por periodos durante el año para permitir la recuperación del ecosistema y para realizar ceremonias de los pueblos indígenas de la Sierra, de modo que hay que consultar las fechas antes de viajar. El calor es fuerte y las caminatas pueden ser largas, así que se recomienda llevar agua, protector solar, repelente y ropa ligera.

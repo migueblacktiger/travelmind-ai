@@ -1,0 +1,11 @@
+resumen: Old Providence McBean Lagoon National Natural Park, on Providencia's northeast coast: mangrove boardwalk, a calm lagoon, coral reef and snorkelling at Crab Cay.
+---
+On the northeastern shore of Providencia, the small Colombian island in the western Caribbean, a protected area safeguards one of the best examples of mangrove forest in the archipelago. Old Providence McBean Lagoon National Natural Park is compact, yet it includes several linked environments: the lagoon, tidal flats, seagrass meadows, sandy beaches and a stretch of the barrier reef that encircles the island. The park forms part of the Seaflower Biosphere Reserve, recognised by UNESCO.
+
+Visitors usually begin on land, where a wooden walkway winds among the mangroves above muddy water. Here you can watch crabs, small fish and birds such as herons and frigatebirds, and learn how the tangled roots protect the coast from storms. Guides from the raizal community, the Afro-Caribbean people of the islands, explain how the mangroves have been used for generations as a source of food and building materials, and why they are now protected.
+
+The sea is the second highlight. Boats leave from the shore to Crab Cay, a small sandy islet with a short trail to a viewpoint, and the nearby waters offer excellent snorkelling. The reef is home to parrotfish, snappers, rays and colourful corals, and sea turtles sometimes feed in the seagrass beds. Because the area is strictly protected, fishing, collecting shells and standing on corals are banned, and operators must follow rules about group size and behaviour.
+
+Getting around the island is easy by scooter, bicycle or taxi, and a visit to the park fits into a morning or afternoon. After Hurricane Iota struck the island in late 2020, buildings and trails were badly damaged, and restoration has continued in stages. For that reason, it is wise to confirm with local operators which parts of the park are open before arranging a trip.
+
+Bring sunscreen that is safe for reefs, a rash guard, water shoes, a hat and a waterproof bag. Move slowly and quietly to see more wildlife, and remember that you are a guest in a place where culture and nature are closely connected. Spending money with raizal guides and family-run businesses helps the community that cares for the island.

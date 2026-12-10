@@ -1,0 +1,11 @@
+resumen: Parque Arví, reserva natural sobre Medellín accesible en metrocable: bosques, senderos, caminos prehispánicos, mercado campesino y vistas del valle.
+---
+Sobre las montañas del oriente de Medellín, a poca distancia del centro urbano, se extiende el Parque Arví, una reserva de bosque andino que funciona como pulmón verde para el valle de Aburrá. Lo particular de este destino es la manera de llegar: se toma el metro hasta la estación Acevedo y allí se transborda al cable aéreo que asciende sobre barrios y laderas hasta la estación Arví, a más de dos mil metros de altitud. El trayecto, por sí solo, ya enseña cómo crece la ciudad por las laderas.
+
+Arriba el aire es más fresco y el paisaje cambia por completo. Hay bosques de pino y ciprés sembrados hace décadas, junto con vegetación nativa, quebradas y zonas de niebla donde cuelgan musgos y bromelias. Los senderos tienen distintos niveles de dificultad: algunos son paseos cortos que parten desde la estación y otros son caminatas de varias horas que conectan con veredas vecinas. En varios tramos se conservan caminos de piedra que, según los estudios arqueológicos, ya usaban los pobladores indígenas antes de la llegada de los españoles.
+
+La experiencia no es solo de naturaleza. En la zona de la estación se organiza un mercado de productores campesinos de la vereda Santa Elena, donde se venden flores, dulces, quesos, arepas y comida típica antioqueña. Santa Elena es además el lugar de origen de los silleteros, las familias que cargan arreglos florales sobre la espalda en el desfile más conocido de la Feria de las Flores, y cada año se habla de esa tradición con orgullo en la vereda.
+
+Entre las actividades habituales hay paseos en bicicleta de montaña, caminatas guiadas, observación de aves, ciclorutas y talleres de educación ambiental. Para evitar aglomeraciones, funciona mejor ir en un día entre semana o muy temprano en fin de semana.
+
+Es sensato llevar una chaqueta liviana y un impermeable, porque el clima de montaña puede pasar de sol a llovizna en pocos minutos. Con calzado cerrado y agua suficiente, el parque se disfruta incluso sin guía. Quien quiera conocer más de cerca la flora y la historia del lugar puede contratar un recorrido interpretativo, y así de paso apoya a las organizaciones locales que cuidan el territorio.

@@ -8,24 +8,31 @@
     "start:backend": "npm start --prefix backend",
     "init:db": "npm run init --prefix backend",
     "build": "ng build",
-    "watch": "ng build --watch --configuration development"
+    "watch": "ng build --watch --configuration development",
+    "test": "npm run test:chunking --prefix backend && npm run test:experimento --prefix backend && npm run dataset:validate --prefix backend",
+    "install:all": "npm ci && npm ci --prefix backend",
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"npm run start:backend\" \"npm start\"",
+    "build:chunks": "npm run build:chunks --prefix backend -- --estrategia all",
+    "vector-indexes": "npm run vector-indexes --prefix backend",
+    "embed:images": "npm run embed:images --prefix backend"
   },
   "dependencies": {
-    "@angular/animations": "^19.2.0",
-    "@angular/common": "^19.2.0",
-    "@angular/compiler": "^19.2.0",
-    "@angular/core": "^19.2.0",
-    "@angular/forms": "^19.2.0",
-    "@angular/platform-browser": "^19.2.0",
-    "@angular/router": "^19.2.0",
+    "@angular/animations": "^22.3.2",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/forms": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/router": "^22.3.2",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
   },
   "devDependencies": {
-    "@angular/build": "^19.2.0",
-    "@angular/cli": "^19.2.0",
-    "@angular/compiler-cli": "^19.2.0",
-    "typescript": "~5.7.2"
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
+    "typescript": "~6.0.3",
+    "concurrently": "^9.1.0"
   }
 }

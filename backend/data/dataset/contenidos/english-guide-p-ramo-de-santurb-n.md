@@ -1,0 +1,11 @@
+resumen: Páramo de Santurbán, a high Andean moorland on the Santander and Norte de Santander border: lakes, frailejones, water supply for cities and a long debate over mining.
+---
+Santurbán is a high-altitude moorland, or páramo, that stretches across the departments of Santander and Norte de Santander, in the Eastern Cordillera of the Andes. Between roughly three thousand and four thousand metres above sea level, the landscape is a wide expanse of grass, small shrubs, bogs and glacial lakes, often wrapped in mist. The soil acts like a giant sponge, collecting rain and fog and releasing water slowly into rivers that supply Bucaramanga, Cúcuta and many other towns.
+
+The vegetation is the main attraction. Frailejones, plants with furry, silvery leaves that grow only a few centimetres each year, cover whole slopes, and they are accompanied by lichens, mosses and tiny flowers adapted to the cold. Among the animals living here are spectacled bears, deer, foxes and rodents, and birds such as the Andean condor and several hummingbirds that feed on high-altitude blossoms. Spotting them requires patience and early starts.
+
+Santurbán has also been a symbol of a national debate. Gold mining projects have been proposed in the area, and many residents, scientists and environmental groups have argued that the páramo is more valuable as a source of drinking water than as a mining site. Large public marches took place in Bucaramanga in defence of it, and the discussion about how to protect the area continues. Learning about this context makes a visit more meaningful, because the landscape is both a natural wonder and a lesson on how a society weighs economic interests against water security.
+
+Trips are usually done with local guides from nearby villages or from Bucaramanga, and some routes require permits because the páramo is a fragile area. Walks go along marked trails, lagoons and viewpoints, and a typical day hike lasts several hours at high altitude, so slow walking, good hydration and rest stops are important.
+
+The weather changes quickly, with cold wind, drizzle and strong sun in a single afternoon. Wear layers, waterproof clothing, gloves and a hat, and carry sunscreen. Stay on the paths, do not pick plants and take your waste with you, since páramo soil takes decades to recover from damage.

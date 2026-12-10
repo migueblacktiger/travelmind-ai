@@ -1,0 +1,11 @@
+resumen: Manizales, capital de Caldas en el Eje Cafetero: catedral neogótica, cable aéreo, miradores, arquitectura en bahareque, café y vista al Nevado del Ruiz.
+---
+Manizales se levanta sobre una cordillera de pendientes muy marcadas, y esa geografía define su carácter. Las calles suben y bajan con tanta inclinación que la ciudad ha desarrollado un sistema de cables aéreos, escaleras mecánicas y miradores que hacen parte de su vida cotidiana. Capital del departamento de Caldas y parte del Eje Cafetero, fue fundada a mediados del siglo diecinueve por colonizadores antioqueños y creció gracias al café, algo que aún se ve en su arquitectura y en su economía.
+
+El centro histórico gira alrededor de la plaza de Bolívar, donde se encuentra la catedral basílica, una iglesia neogótica de concreto cuya torre es una de las más altas de Colombia. Se puede subir a sus niveles superiores para ver el casco urbano, los tejados y, cuando el cielo está despejado, la silueta nevada del volcán. Cerca están el Palacio de la Gobernación, el teatro Los Fundadores y varias casas que combinan bahareque, madera y detalles republicanos.
+
+La ciudad también tiene una fuerte tradición universitaria, y eso se nota en su vida cultural, con cafés, festivales de teatro, galerías y espacios de música. Cada enero se celebra la Feria de Manizales, con desfiles, corridas de toros, conciertos y la elección de una reina, que llena la ciudad de visitantes. Para quienes prefieren la calma, los parques y jardines botánicos ofrecen otra cara, más verde y reposada.
+
+Entre los lugares que no se suelen perder están el mirador de Chipre, con una vista amplia sobre los valles cafeteros, y el cable aéreo, que cruza barrios y permite entender la forma de la ciudad. Desde Manizales se organizan salidas a fincas cafeteras, termales y rutas hacia el Parque Los Nevados, de modo que funciona bien como base de varios días.
+
+Hay que contar con que la ciudad es exigente para las piernas y con que el clima es variable: puede amanecer despejado y cerrarse con niebla al mediodía. Calzado cómodo, una chaqueta ligera y paciencia para las cuestas son buenos aliados. En los cafés y restaurantes del centro es fácil probar un buen café de origen local y platos regionales como la bandeja paisa o el sancocho, que muestran la herencia antioqueña de la zona.

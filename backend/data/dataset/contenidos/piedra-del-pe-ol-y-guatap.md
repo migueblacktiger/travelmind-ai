@@ -1,0 +1,11 @@
+resumen: Embalse de más de 2.200 hectáreas con deportes náuticos, la Piedra de El Peñol de 220 metros y el pueblo pintado de Guatapé, a 75 km de Medellín.
+---
+Dos municipios antioqueños rodean el embalse del complejo hidroeléctrico de Guatapé, un gran espejo de agua de más de dos mil doscientas hectáreas con islas y penínsulas que se ha convertido en uno de los destinos de fin de semana preferidos por los habitantes de Medellín. Sobre sus aguas se practican deportes náuticos y se hacen paseos en bote, y en sus orillas hay un parque recreativo de experiencias acuáticas administrado por una caja de compensación familiar.
+
+La Piedra de El Peñol es un monolito de unos doscientos veinte metros de altura al que se sube por una escalera de unos setecientos dos escalones construida en una grieta de la roca. Desde la cima se divisa todo el embalse, y con un poco de atención se distinguen los vestigios del antiguo casco urbano de El Peñol, que fue inundado y reubicado cuando se construyó la represa en las décadas de 1960 y 1970. La vista de los brazos de agua entre colinas verdes es una de las imágenes más fotografiadas de Antioquia.
+
+El pueblo de Guatapé tiene su propio encanto. Su atractivo principal es la plazoleta de los Zócalos, donde las fachadas de las casas están pintadas a mano con figuras en relieve que cuentan la historia, los oficios y las costumbres de sus habitantes. Caminar por sus calles, tomar algo en los cafés y entrar a las tiendas de artesanías es un plan tranquilo que complementa el ascenso a la piedra.
+
+Para llegar desde Medellín, el trayecto cubre unos setenta y cinco kilómetros y toma entre hora y media y dos horas, ya sea en vehículo particular o en bus intermunicipal desde la Terminal del Norte. Desde Bogotá el viaje por carretera suele superar las ocho horas, por lo que la mayoría de los viajeros que vienen de la capital prefieren volar primero a Medellín.
+
+Las entradas, los horarios de apertura de la piedra y las tarifas de los paseos en bote cambian con el tiempo, así que conviene consultarlos antes de viajar. Se recomienda subir temprano, cuando hay menos gente y el calor es menor, llevar agua, usar zapatos con buen agarre y ser prudente en los escalones húmedos. Los fines de semana y los puentes festivos el lugar se llena, de modo que entre semana la experiencia es más relajada.

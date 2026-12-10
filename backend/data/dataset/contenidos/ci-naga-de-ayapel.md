@@ -1,0 +1,11 @@
+resumen: Ciénaga de Ayapel, gran humedal de Córdoba: pesca artesanal, paseos en canoa, aves acuáticas y una cocina ribereña de bocachico, bagre y arroz con pescado.
+---
+En el sur del departamento de Córdoba, donde confluyen los ríos San Jorge, Cauca y Magdalena, la llanura se convierte en un mosaico de agua, pastizales y bosques inundables. La ciénaga de Ayapel es el corazón de ese sistema: un humedal enorme que cambia de tamaño con las lluvias y que ha sostenido durante siglos a pescadores, ganaderos y agricultores. Para quien llega desde las montañas, es un paisaje distinto, plano y abierto, con un horizonte lleno de cielo.
+
+La vida en Ayapel se organiza alrededor del agua. Los pescadores salen temprano en canoas con redes y atarrayas, y durante el verano, cuando el nivel baja, se concentran las capturas más abundantes. Entre las especies más comunes están el bocachico, el bagre, el moncholo y la mojarra, que alimentan a la población local y llegan a mercados de ciudades cercanas. Muchas familias también crían ganado o cultivan arroz y maíz en las tierras que el agua deja al retirarse.
+
+Quien visita puede hacer paseos en canoa o lancha por los caños y por la ciénaga, observando garzas, patos, jacanas y otras aves acuáticas que se reúnen en grandes bandadas. Algunos guías locales cuentan historias sobre el origen del pueblo, las fiestas ribereñas y los cambios que han traído la minería, la ganadería y la deforestación sobre el humedal. Entender esa historia ayuda a ver por qué la conservación de la ciénaga es un asunto de interés para toda la región.
+
+La gastronomía ribereña es uno de los grandes motivos para ir. El pescado se sirve frito, sudado o en sancocho, acompañado de arroz con coco, yuca, patacón y bollo. Los restaurantes del malecón del pueblo suelen preparar el pescado del día, y los precios son moderados. Probar un plato de bocachico recién pescado es una buena forma de acercarse a la cultura local.
+
+El calor y la humedad son intensos, por lo que se agradecen sombrero, camisa de manga larga, repelente y mucha agua. Para recorrer la ciénaga hay que contratar lanchas con operadores del pueblo, preguntar por chalecos salvavidas y evitar las horas de más sol. Antes de viajar es útil informarse sobre el estado de las vías y las lluvias, porque en temporada de inundaciones algunos caminos se cierran.

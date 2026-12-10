@@ -1,0 +1,11 @@
+resumen: Puerto del extremo sur del Pacífico colombiano con playas, ballenas, buceo, islas cercanas, manglares y cultura afro de marimba y currulao.
+---
+Tumaco, llamada la Perla del Pacífico, está casi en el extremo sur del litoral pacífico colombiano, cerca de la frontera con Ecuador. Es un destino de playas amplias, avistamiento de ballenas y cultura afrocolombiana, con una de las tradiciones musicales más ricas del país, basada en la marimba de chonta, los cununos y el currulao. Su ritmo es distinto al del Caribe: más lento, más húmedo y marcado por las mareas.
+
+Desde el casco urbano se organizan actividades de buceo y paseos en lancha por las islas cercanas. Una de las más conocidas es la isla El Morro, en cuya playa se forma un arco natural bajo el que se puede cruzar cuando la marea baja. Otra es la isla Bocagrande, de extensas playas, que inspiró la canción Noches de Bocagrande, del compositor Faustino Arias. Los horarios de las salidas dependen de la marea, de modo que es útil coordinar con los lancheros el día anterior.
+
+También se puede apreciar la biodiversidad de Cabo Manglares, a unos cuarenta y cinco kilómetros del casco urbano del municipio, un ecosistema de manglares, esteros y playas donde desovan las tortugas marinas. Los recorridos suelen hacerse en lancha con guías de la zona, y permiten ver aves, cangrejos y la dinámica de las mareas en un entorno poco intervenido. Entre julio y octubre, las ballenas jorobadas pasan frente a la costa.
+
+La gastronomía de Tumaco se basa en pescados y mariscos preparados con coco, como el encocado de pescado, acompañados de patacones y arroz, y con bebidas locales como el tumbacatre. Comer en restaurantes pequeños y contratar guías locales es la mejor manera de que el turismo beneficie a la población.
+
+Se llega en avión desde Bogotá y Cali, o por vía terrestre desde Pasto, en un recorrido de unas ocho horas. Dado que la situación de orden público en esta zona ha sido compleja en distintos momentos, es esencial consultar las recomendaciones oficiales vigentes y viajar con operadores reconocidos. El clima es caluroso y muy húmedo, con lluvias frecuentes, por lo que son necesarios repelente, protector solar e impermeable.

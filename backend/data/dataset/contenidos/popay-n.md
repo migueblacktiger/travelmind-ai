@@ -1,0 +1,11 @@
+resumen: Ciudad Blanca del Cauca, fundada en 1537, con centro histórico de edificaciones de los siglos XVII al XIX, templos coloniales y el Morro de Tulcán.
+---
+Popayán, la Ciudad Blanca, se destaca por la arquitectura tradicional de sus casas coloniales encaladas. Fue fundada en 1537 y durante el periodo colonial y buena parte del republicano fue la ciudad más importante del sur de Colombia, sede de familias influyentes, de universidades y de movimientos políticos. El centro histórico es testigo de ese pasado, con edificaciones de los siglos diecisiete, dieciocho y diecinueve que aún se usan como viviendas, hoteles, museos y oficinas.
+
+Entre sus templos más conocidos están San Francisco, la Ermita, el Santuario de Belén y el Templo de la Encarnación, junto al antiguo convento de las monjas. La Ermita de Jesús Nazareno, construida hacia 1612, es la primera iglesia de la ciudad. Estas construcciones han sufrido terremotos a lo largo de los siglos y han sido restauradas varias veces, y en sus muros se pueden ver las huellas de esos procesos.
+
+Otros lugares de interés son la Torre del Reloj, símbolo de la ciudad, el Puente del Humilladero, un largo puente de arcos de ladrillo que cruza el río Molino, y el Morro de Tulcán, una colina con una estructura de origen prehispánico que antes sirvió como cementerio de los pueblos indígenas de la región. Desde su cima se tiene una buena vista de la ciudad y de las montañas circundantes, y es un lugar muy visitado por los habitantes al atardecer.
+
+Desde Bogotá hay vuelos en distintas aerolíneas que llegan a Popayán, y por tierra el viaje desde Cali toma unas tres horas y media hacia el sur, pasando por Santander de Quilichao. La ciudad es pequeña y la mayoría de los atractivos se recorren a pie, por calles empedradas con pendientes suaves.
+
+La altitud de unos mil setecientos metros da un clima templado, con lluvias frecuentes en varios meses del año, por lo que se recomienda llevar paraguas. La Semana Santa de Popayán es una de las celebraciones religiosas más importantes del país, y atrae a miles de visitantes, de modo que el alojamiento debe reservarse con mucha anticipación. Fuera de esa temporada, la ciudad es tranquila y agradable para caminar.

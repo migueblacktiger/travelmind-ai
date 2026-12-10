@@ -1,0 +1,634 @@
+openapi: 3.0.3
+info:
+  title: TravelMind AI API
+  version: 2.0.0
+  description: |
+    API del asistente turístico de Colombia: búsqueda híbrida (filtros + similitud vectorial) sobre chunks
+    almacenados en MongoDB, búsqueda multimodal con CLIP y generación de respuestas con RAG (Groq).
+
+    **Identificación de usuario.** No hay autenticación. Para atribuir el historial, envía el encabezado
+    `X-User-Email` con un usuario de demostración (`GET /usuarios`), por ejemplo `ana@travelmind.test`.
+    En Swagger UI usa el botón **Authorize**. Sin encabezado la consulta es anónima.
+
+    **Estrategias de chunking:** `fixed-size`, `sentence-aware` y `semantic`. Cada una se consulta de forma
+    aislada gracias al campo `estrategia_chunking` (filter del índice `vidx_chunks`).
+
+    **Scores.** `score` de la búsqueda vectorial es el `vectorSearchScore` de Atlas con coseno, `(1 + coseno) / 2`,
+    entre 0 y 1. En modo `texto` es el `textScore` de MongoDB (no comparable con el anterior).
+servers:
+  - url: /
+    description: Servidor actual
+tags:
+  - name: Búsqueda
+  - name: RAG
+  - name: Chunks y estadísticas
+  - name: Catálogo
+  - name: Usuarios
+  - name: Sistema
+security:
+  - {}
+  - UserEmail: []
+paths:
+  /search:
+    post:
+      tags: [Búsqueda]
+      summary: Búsqueda híbrida sobre chunks
+      description: |
+        Genera el embedding de la consulta con all-MiniLM-L6-v2 y ejecuta `$vectorSearch` sobre `vidx_chunks`,
+        prefiltrando por estrategia, idioma, categoría y rango de fechas. Con `modo: texto` usa `$text` sobre
+        `chunk_texto` para comparar búsqueda léxica contra semántica. Sin Atlas se usa un respaldo de coseno
+        local (se indica en `operacion` y `aviso`). Se registra en el historial salvo `registrar: false`.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/SearchRequest' }
+            examples:
+              semantica:
+                summary: Búsqueda semántica con filtros
+                value: { query: "pueblos con café y paisaje cafetero", estrategia: semantic, idioma: es, categoria: Cultura, fechaDesde: "2023-01-01", k: 3 }
+              comparar_fixed:
+                summary: La misma consulta con otra estrategia
+                value: { query: "pueblos con café y paisaje cafetero", estrategia: fixed-size, k: 3 }
+              lexica:
+                summary: Modo léxico ($text)
+                value: { query: "Salento", modo: texto, k: 3 }
+      responses:
+        '200':
+          description: Chunks ordenados por relevancia, con su documento padre.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/SearchResponse' }
+              example:
+                modo: vectorial
+                operacion: "$vectorSearch (vidx_chunks) + $addFields + $lookup + $project"
+                modelo: Xenova/all-MiniLM-L6-v2
+                filtros: { estrategia: semantic, idioma: es, categoria: Cultura, fechaDesde: "2023-01-01T00:00:00.000Z", fechaHasta: null, k: 3 }
+                total: 1
+                resultados:
+                  - _id: 665f1c2e9b1d4a0012ab34cd
+                    chunk_index: 2
+                    estrategia_chunking: semantic
+                    chunk_texto: "Salento es el punto de partida para recorrer el Valle del Cocora..."
+                    n_tokens: 142
+                    score: 0.8127
+                    idioma: es
+                    categoria: Cultura
+                    fecha: "2024-03-10T00:00:00.000Z"
+                    documento: { id: 665f1c2e9b1d4a0012ab0001, titulo: Salento, slug: salento, region: Quindío, categoria: Cultura }
+                    imagen: http://localhost:3000/data/images/salento.jpg
+        '400': { $ref: '#/components/responses/Error' }
+        '404': { $ref: '#/components/responses/UsuarioNoEncontrado' }
+  /search/imagen:
+    post:
+      tags: [Búsqueda]
+      summary: Búsqueda multimodal con CLIP (texto→imagen o imagen→imagen)
+      description: |
+        Con `query` (JSON) busca imágenes por descripción de texto (CLIP rinde mejor en inglés).
+        Con un archivo `imagen` (multipart/form-data; JPEG, PNG o WebP, máx. 5 MB) busca imágenes similares.
+        Si se envía el archivo, tiene prioridad sobre `query`.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/ImagenTextoRequest' }
+            examples:
+              texto_imagen:
+                value: { query: "a tropical beach with palm trees", k: 4 }
+          multipart/form-data:
+            schema:
+              type: object
+              required: [imagen]
+              properties:
+                imagen: { type: string, format: binary, description: "JPEG, PNG o WebP, máx. 5 MB" }
+                k: { type: integer, minimum: 1, maximum: 50, default: 5 }
+                registrar: { type: boolean, default: true }
+      responses:
+        '200':
+          description: Imágenes más similares con su documento padre.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ImagenResponse' }
+              example:
+                modo: texto-imagen
+                operacion: "$vectorSearch (vidx_imagenes) + $addFields + $lookup + $project"
+                modelo: Xenova/clip-vit-base-patch32
+                total: 1
+                resultados:
+                  - _id: 665f1c2e9b1d4a0012ab9999
+                    ruta_archivo: images/gir-n.jpg
+                    url: http://localhost:3000/data/images/gir-n.jpg
+                    descripcion: "Ilustración editorial original de Girón."
+                    etiquetas: [giron, ciudad]
+                    score: 0.61
+                    documento: { id: 665f1c2e9b1d4a0012ab0002, titulo: Girón, slug: giron, region: Santander, categoria: Ciudad }
+        '400': { $ref: '#/components/responses/Error' }
+        '404': { $ref: '#/components/responses/UsuarioNoEncontrado' }
+        '413':
+          description: La imagen supera 5 MB.
+          content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } }
+  /rag:
+    post:
+      tags: [RAG]
+      summary: Responder una pregunta con contexto de MongoDB y un LLM (Groq)
+      description: |
+        Recupera `k` chunks (igual que `/search`), aplica un umbral de relevancia y, si lo supera, construye un
+        prompt con el contexto numerado y llama a Groq. `modo` indica qué ocurrió:
+
+        - `rag`: respuesta generada con citas `[n]` a `fuentes`.
+        - `sin_informacion`: el mejor chunk no alcanzó el umbral; no se llama al LLM ni se inventa contexto.
+        - `solo_recuperacion`: el LLM falló; se devuelven los fragmentos y `llm_error`, sin simular una respuesta de IA.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/RagRequest' }
+            examples:
+              eje_cafetero:
+                summary: Pregunta dentro del dominio
+                value: { pregunta: "Explica las principales opciones para visitar el Eje Cafetero en 3 días", estrategia: sentence-aware, k: 5 }
+              fuera_de_dominio:
+                summary: Pregunta fuera del dominio
+                value: { pregunta: "¿Cómo se hace una paella?" }
+      responses:
+        '200':
+          description: Resultado del pipeline RAG.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/RagResponse' }
+              examples:
+                rag:
+                  value:
+                    modo: rag
+                    llm_usado: true
+                    respuesta: "Puedes dedicar el primer día a Salento y el Valle del Cocora [1]..."
+                    fuentes:
+                      - { n: 1, titulo: Salento, doc_id: 665f1c2e9b1d4a0012ab0001, chunk_index: 2, score: 0.81, region: Quindío, citada: true }
+                    estrategia: sentence-aware
+                    modelo: openai/gpt-oss-20b
+                    k: 5
+                    umbral: 0.65
+                    mejor_score: 0.81
+                    recuperacion: "$vectorSearch (vidx_chunks) + $addFields + $lookup + $project"
+                    tiempos: { embedding_ms: 40, busqueda_ms: 35, llm_ms: 900, total_ms: 980 }
+                sin_informacion:
+                  value:
+                    modo: sin_informacion
+                    llm_usado: false
+                    respuesta: "No hay información suficiente en la base de conocimiento para responder esa pregunta."
+                    fuentes: []
+                    candidatos:
+                      - { n: 1, titulo: Girón, doc_id: 665f1c2e9b1d4a0012ab0002, chunk_index: 5, score: 0.55, region: Santander }
+                    estrategia: sentence-aware
+                    modelo: openai/gpt-oss-20b
+                    k: 5
+                    umbral: 0.65
+                    mejor_score: 0.55
+                    tiempos: { embedding_ms: 38, busqueda_ms: 30, llm_ms: 0, total_ms: 70 }
+        '400': { $ref: '#/components/responses/Error' }
+        '404': { $ref: '#/components/responses/UsuarioNoEncontrado' }
+  /chunks:
+    get:
+      tags: [Chunks y estadísticas]
+      summary: Listar chunks (sin embeddings)
+      description: Hasta 50 chunks ordenados por documento e índice; sirve para inspeccionar cada estrategia.
+      parameters:
+        - name: estrategia
+          in: query
+          schema: { $ref: '#/components/schemas/Estrategia' }
+      responses:
+        '200':
+          description: Chunks encontrados.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  total: { type: integer }
+                  estrategia: { type: string }
+                  chunks:
+                    type: array
+                    items: { $ref: '#/components/schemas/ChunkListado' }
+              example:
+                total: 1
+                estrategia: fixed-size
+                chunks:
+                  - { doc_id: 665f1c2e9b1d4a0012ab0001, chunk_index: 0, estrategia_chunking: fixed-size, chunk_texto: "En Salento, la experiencia...", modelo: Xenova/all-MiniLM-L6-v2, idioma: es }
+  /stats/chunks:
+    get:
+      tags: [Chunks y estadísticas]
+      summary: Estadísticas de chunks por estrategia
+      description: "`$group` por `estrategia_chunking`: número de chunks, chunks por documento, longitud y tokens medios."
+      parameters:
+        - name: idioma
+          in: query
+          schema: { type: string, enum: [es, en] }
+      responses:
+        '200':
+          description: Una fila por estrategia.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  operacion: { type: string }
+                  estrategias:
+                    type: array
+                    items: { $ref: '#/components/schemas/StatsChunk' }
+              example:
+                operacion: "$group + $project"
+                estrategias:
+                  - { estrategia_chunking: fixed-size, n_chunks: 700, n_documentos: 100, chunks_por_documento: 7, long_media_caracteres: 780.4, tokens_medios: 170.2, tokens_min: 20, tokens_max: 256 }
+        '400': { $ref: '#/components/responses/Error' }
+  /experimentos:
+    get:
+      tags: [Chunks y estadísticas]
+      summary: Resultados del experimento de chunking
+      description: "Lee la colección `experimentos` (un documento por nombre de experimento y estrategia, con sus consultas de prueba)."
+      parameters:
+        - name: nombre
+          in: query
+          schema: { type: string }
+      responses:
+        '200':
+          description: Experimentos guardados, del más reciente al más antiguo.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  total: { type: integer }
+                  experimentos:
+                    type: array
+                    items: { type: object, additionalProperties: true }
+  /stats/documentos:
+    get:
+      tags: [Chunks y estadísticas]
+      summary: Estadísticas de documentos por categoría e idioma
+      description: "`$group` por categoría e idioma: número de documentos, longitud media y rango de fechas."
+      responses:
+        '200':
+          description: Una fila por categoría e idioma.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  operacion: { type: string }
+                  grupos:
+                    type: array
+                    items: { $ref: '#/components/schemas/StatsDocumento' }
+              example:
+                operacion: "$group + $project"
+                grupos:
+                  - { categoria: Naturaleza, idioma: es, n_documentos: 35, long_media_caracteres: 4300, fecha_min: "2022-01-05T00:00:00.000Z", fecha_max: "2026-11-20T00:00:00.000Z" }
+  /destinos:
+    get:
+      tags: [Catálogo]
+      summary: Catálogo de destinos con su imagen
+      responses:
+        '200':
+          description: Destinos del catálogo.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  destinos:
+                    type: array
+                    items: { $ref: '#/components/schemas/Destino' }
+  /destinos/buscar:
+    post:
+      tags: [Catálogo]
+      summary: Filtrar el catálogo (categoría, fechas, texto)
+      description: Usado por la interfaz en cada pulsación; **no** se registra en el historial.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                query: { type: string }
+                idioma: { type: string, enum: [es, en], default: es }
+                categoria: { $ref: '#/components/schemas/Categoria' }
+                fechaDesde: { type: string, format: date }
+                fechaHasta: { type: string, format: date }
+                soloCatalogo: { type: boolean, default: true }
+            example: { query: "café", categoria: Naturaleza, idioma: es }
+      responses:
+        '200':
+          description: Destinos que cumplen los filtros (máx. 20).
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  resultados:
+                    type: array
+                    items: { $ref: '#/components/schemas/Destino' }
+                  total: { type: integer }
+                  operacion: { type: string }
+        '400': { $ref: '#/components/responses/Error' }
+  /usuarios:
+    get:
+      tags: [Usuarios]
+      summary: Usuarios de demostración
+      description: Lista los usuarios que se pueden enviar en `X-User-Email`.
+      security: [{}]
+      responses:
+        '200':
+          description: Usuarios de demo.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  usuarios:
+                    type: array
+                    items: { $ref: '#/components/schemas/Usuario' }
+              example:
+                usuarios:
+                  - { nombre: Ana Rojas, correo: ana@travelmind.test, idioma: es }
+  /usuarios/{correo}/historial:
+    get:
+      tags: [Usuarios]
+      summary: Historial de consultas de un usuario
+      description: Últimas 20 consultas explícitas (`/search`, `/search/imagen`, `/rag`).
+      security: [{}]
+      parameters:
+        - name: correo
+          in: path
+          required: true
+          schema: { type: string, format: email }
+          example: ana@travelmind.test
+      responses:
+        '200':
+          description: Historial del usuario.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  nombre: { type: string }
+                  correo: { type: string }
+                  historial_consultas:
+                    type: array
+                    items: { $ref: '#/components/schemas/ItemHistorial' }
+        '400': { $ref: '#/components/responses/Error' }
+        '404': { $ref: '#/components/responses/UsuarioNoEncontrado' }
+  /health:
+    get:
+      tags: [Sistema]
+      summary: Estado de la API y conteo de documentos por colección
+      security: [{}]
+      responses:
+        '200':
+          description: API y MongoDB operativos.
+          content:
+            application/json:
+              example:
+                ok: true
+                mongodb: true
+                entrega: 2
+                modo: MongoDB Atlas
+                base_datos: travelmind
+                colecciones: { documentos: 100, imagenes: 50, chunks: 2100, usuarios: 3 }
+  /esquema:
+    get:
+      tags: [Sistema]
+      summary: Validadores e índices por colección
+      security: [{}]
+      responses:
+        '200':
+          description: Esquema vigente en la base de datos.
+          content:
+            application/json:
+              example:
+                entrega: 2
+                indices_planificados: { chunks: [] }
+                colecciones: [{ coleccion: chunks, validator: { $jsonSchema: {} }, indices: [idx_doc_estrategia] }]
+components:
+  securitySchemes:
+    UserEmail:
+      type: apiKey
+      in: header
+      name: X-User-Email
+      description: "Correo de un usuario de demostración (sin autenticación real). Ej.: ana@travelmind.test"
+  responses:
+    Error:
+      description: Entrada inválida.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+          example: { error: "estrategia debe ser una de: fixed-size, sentence-aware, semantic." }
+    UsuarioNoEncontrado:
+      description: El correo de `X-User-Email` no corresponde a ningún usuario.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+          example: { error: "Usuario no encontrado: nadie@travelmind.test" }
+  schemas:
+    Error:
+      type: object
+      properties:
+        error: { type: string }
+        detalle: { type: string }
+    Estrategia:
+      type: string
+      enum: [fixed-size, sentence-aware, semantic]
+      default: sentence-aware
+    Categoria:
+      type: string
+      enum: [Naturaleza, Cultura, Aventura, Playa, Ciudad, Gastronomía]
+    SearchRequest:
+      type: object
+      required: [query]
+      properties:
+        query: { type: string, description: Consulta en lenguaje natural }
+        modo: { type: string, enum: [vectorial, texto], default: vectorial }
+        estrategia: { $ref: '#/components/schemas/Estrategia' }
+        idioma: { type: string, enum: [es, en], default: es }
+        categoria: { $ref: '#/components/schemas/Categoria' }
+        fechaDesde: { type: string, format: date }
+        fechaHasta: { type: string, format: date }
+        k: { type: integer, minimum: 1, maximum: 50, default: 5 }
+        registrar: { type: boolean, default: true, description: "false = no dejar rastro en consultas/historial" }
+    ImagenTextoRequest:
+      type: object
+      required: [query]
+      properties:
+        query: { type: string }
+        k: { type: integer, minimum: 1, maximum: 50, default: 5 }
+        registrar: { type: boolean, default: true }
+    RagRequest:
+      type: object
+      required: [pregunta]
+      properties:
+        pregunta: { type: string, maxLength: 1000 }
+        estrategia: { $ref: '#/components/schemas/Estrategia' }
+        idioma: { type: string, enum: [es, en], default: es }
+        categoria: { $ref: '#/components/schemas/Categoria' }
+        fechaDesde: { type: string, format: date }
+        fechaHasta: { type: string, format: date }
+        k: { type: integer, minimum: 1, maximum: 50, default: 5 }
+        registrar: { type: boolean, default: true }
+    DocumentoPadre:
+      type: object
+      properties:
+        id: { type: string }
+        titulo: { type: string }
+        slug: { type: string }
+        region: { type: string }
+        categoria: { type: string }
+    ChunkResultado:
+      type: object
+      properties:
+        _id: { type: string }
+        chunk_index: { type: integer }
+        estrategia_chunking: { $ref: '#/components/schemas/Estrategia' }
+        chunk_texto: { type: string }
+        n_tokens: { type: integer }
+        score: { type: number }
+        idioma: { type: string }
+        categoria: { type: string }
+        fecha: { type: string, format: date-time }
+        documento: { $ref: '#/components/schemas/DocumentoPadre' }
+        imagen: { type: string, nullable: true }
+    SearchResponse:
+      type: object
+      properties:
+        modo: { type: string, enum: [vectorial, texto] }
+        operacion: { type: string, description: Etapas del pipeline usadas }
+        aviso: { type: string, description: "Presente si se usó el respaldo local sin $vectorSearch" }
+        modelo: { type: string, nullable: true }
+        filtros: { type: object }
+        total: { type: integer }
+        resultados:
+          type: array
+          items: { $ref: '#/components/schemas/ChunkResultado' }
+    ImagenResultado:
+      type: object
+      properties:
+        _id: { type: string }
+        ruta_archivo: { type: string }
+        url: { type: string }
+        descripcion: { type: string }
+        etiquetas: { type: array, items: { type: string } }
+        score: { type: number }
+        documento: { $ref: '#/components/schemas/DocumentoPadre' }
+    ImagenResponse:
+      type: object
+      properties:
+        modo: { type: string, enum: [texto-imagen, imagen-imagen] }
+        operacion: { type: string }
+        modelo: { type: string }
+        aviso: { type: string }
+        total: { type: integer }
+        resultados:
+          type: array
+          items: { $ref: '#/components/schemas/ImagenResultado' }
+    Fuente:
+      type: object
+      properties:
+        n: { type: integer, description: "Número usado en las citas [n]" }
+        titulo: { type: string }
+        doc_id: { type: string }
+        chunk_index: { type: integer }
+        estrategia: { type: string, description: "Estrategia de chunking del fragmento recuperado" }
+        fragmento: { type: string, description: "Texto del chunk enviado al LLM (evidencia)" }
+        score: { type: number }
+        region: { type: string }
+        citada: { type: boolean, description: "true si la respuesta cita esta fuente" }
+    RagResponse:
+      type: object
+      properties:
+        modo: { type: string, enum: [rag, sin_informacion, solo_recuperacion] }
+        llm_usado: { type: boolean }
+        respuesta: { type: string }
+        fuentes:
+          type: array
+          items: { $ref: '#/components/schemas/Fuente' }
+        candidatos:
+          type: array
+          description: Solo en `sin_informacion`; lo más cercano encontrado, para calibrar el umbral.
+          items: { $ref: '#/components/schemas/Fuente' }
+        estrategia: { type: string }
+        modelo: { type: string }
+        k: { type: integer }
+        umbral: { type: number }
+        mejor_score: { type: number, nullable: true }
+        recuperacion: { type: string }
+        llm_error:
+          type: object
+          description: Solo en `solo_recuperacion`.
+          properties:
+            tipo: { type: string, enum: [sin_clave, auth, rate_limit, timeout, red, modelo, http, vacia] }
+            mensaje: { type: string }
+        uso_tokens: { type: object, nullable: true }
+        tiempos:
+          type: object
+          properties:
+            embedding_ms: { type: integer }
+            busqueda_ms: { type: integer }
+            llm_ms: { type: integer }
+            total_ms: { type: integer }
+    ChunkListado:
+      type: object
+      properties:
+        doc_id: { type: string }
+        chunk_index: { type: integer }
+        estrategia_chunking: { $ref: '#/components/schemas/Estrategia' }
+        chunk_texto: { type: string }
+        modelo: { type: string }
+        idioma: { type: string }
+    StatsChunk:
+      type: object
+      properties:
+        estrategia_chunking: { $ref: '#/components/schemas/Estrategia' }
+        n_chunks: { type: integer }
+        n_documentos: { type: integer }
+        chunks_por_documento: { type: number }
+        long_media_caracteres: { type: number }
+        tokens_medios: { type: number }
+        tokens_min: { type: integer }
+        tokens_max: { type: integer }
+    StatsDocumento:
+      type: object
+      properties:
+        categoria: { type: string }
+        idioma: { type: string }
+        n_documentos: { type: integer }
+        long_media_caracteres: { type: number }
+        fecha_min: { type: string, format: date-time }
+        fecha_max: { type: string, format: date-time }
+    Destino:
+      type: object
+      properties:
+        id: { type: integer }
+        _id: { type: string }
+        name: { type: string }
+        region: { type: string }
+        category: { type: string }
+        description: { type: string }
+        image: { type: string }
+        duration: { type: string }
+        tag: { type: string }
+        emoji: { type: string }
+        idioma: { type: string }
+        fecha: { type: string, format: date-time }
+        fuente: { type: string }
+        score: { type: number }
+    Usuario:
+      type: object
+      properties:
+        nombre: { type: string }
+        correo: { type: string, format: email }
+        idioma: { type: string, enum: [es, en] }
+        total_consultas: { type: integer, description: "Lo mantiene el Atlas Trigger (opcional)" }
+    ItemHistorial:
+      type: object
+      properties:
+        pregunta: { type: string }
+        endpoint: { type: string, enum: [/search, /search/imagen, /rag] }
+        fecha: { type: string, format: date-time }
+        filtros: { type: object }

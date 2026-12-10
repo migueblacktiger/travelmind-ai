@@ -1,0 +1,11 @@
+resumen: Pueblo patrimonio fundado en 1631 junto a Bucaramanga, con calles de piedra oscura, fachadas blancas, basílica menor y malecón sobre el río de Oro.
+---
+Oficialmente San Juan de Girón, y anteriormente Villa de los Caballeros de Girón, este municipio fundado en 1631 hace parte del área metropolitana de Bucaramanga y es pueblo patrimonio de Colombia. Se destaca por sus calles de piedra oscura, que contrastan con las fachadas completamente blancas de las casas coloniales, y por un ambiente de pueblo tranquilo a pocos minutos de una ciudad con mucho movimiento. Recorrerlo a pie toma una tarde y resulta muy agradable.
+
+El Parque Principal, con la Basílica Menor del Señor de los Milagros, es el punto central del municipio. Allí se encuentran restaurantes, cafés y heladerías con mesas en la plaza. También se destacan los parques de Las Nieves, Peralta y Gallineral, y las capillas de Las Nieves y San Roque, que conservan elementos de la arquitectura religiosa de los siglos pasados. En muchas esquinas hay casas con patios interiores convertidos en hoteles, galerías o talleres de artesanos.
+
+Girón cuenta con un malecón turístico que bordea el río de Oro, famoso especialmente por sus puestos de fritanga, la comida frita típica de la región, que se acompaña con bebidas frías. Es un lugar muy visitado por los habitantes de Bucaramanga durante los fines de semana, cuando hay música, vendedores y paseos en pequeñas embarcaciones. Para quienes prefieren la calma, conviene ir en horas de la mañana o entre semana.
+
+Por su ubicación, llegar es sencillo. Girón forma parte del área metropolitana de Bucaramanga y limita con el municipio de Lebrija, donde se encuentra el aeropuerto Palonegro, que sirve a la capital de Santander. Desde Bucaramanga, Floridablanca o Piedecuesta se llega en transporte público o en taxi, y el trayecto desde el centro de Bucaramanga suele tomar unos treinta minutos, dependiendo del tráfico.
+
+El clima es cálido durante el día, así que se recomienda llevar ropa fresca, sombrero y protector solar, y beber agua con frecuencia. Las calles empedradas son irregulares, de manera que el calzado cómodo es importante. Girón se combina bien con una visita a Barichara o al cañón del Chicamocha, y se puede usar como base para alojarse con precios generalmente más bajos que en el centro de Bucaramanga.

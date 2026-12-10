@@ -1,0 +1,11 @@
+resumen: Macuira National Natural Park in northern La Guajira: a mountain oasis of cloud forest rising from the desert, with Wayuu communities and dunes.
+---
+Macuira National Natural Park lies in the far north of La Guajira, where the desert meets the Caribbean sea. It covers roughly twenty-five thousand hectares and is famous for a surprising contrast: a small mountain range whose upper slopes catch the moisture of the trade winds and support cloud forest, surrounded by arid land and sand. For visitors it feels like an island of green in the middle of an ocean of desert.
+
+One of the main attractions is the Aleewolu dunes, whose pale sand sits close to the park's hills and creates striking photographs in the late afternoon. Nearby you will find small Wayuu settlements and villages such as Waretpa, Puerto Estrella, Nazareth, Siapana, Tawaira and Punta Espada, which serve as stopping points on the way in and out of the park. The area is home to many birds, and the damp mountain trails offer a cool break from the heat of the plain.
+
+Reaching Macuira is a real expedition. The overland journey starts in Uribia, the main town of the Wayuu territory, and continues through Bahía Portete to Nazareth, a trip that can take about twelve hours on rough tracks, depending on the season. Because roads are unmarked and distances are long, most travellers hire a tour led by Wayuu guides, who know the terrain, speak the language and can arrange food and lodging in the communities.
+
+Local rules matter here. Entry is organised with the communities and with the national parks authority, and it is polite to ask permission before photographing people, homes or sacred places. It is also advisable to be vaccinated against yellow fever before visiting, as health authorities recommend for the area, and to bring your own medicine and first-aid supplies.
+
+Daytime heat is intense, water is scarce and phone signal is unreliable, so carry plenty of drinking water, sun protection and cash for fuel and lodging. The best months for travel are usually the drier ones, because rains can turn the tracks into mud. Buying handicrafts directly from weavers and sleeping in family-run rancherías are good ways to make sure the benefits of tourism stay with the community.

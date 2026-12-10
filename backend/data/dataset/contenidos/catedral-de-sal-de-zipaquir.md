@@ -1,0 +1,11 @@
+resumen: Templo subterráneo tallado en una mina de sal de Cundinamarca: túnel de 386 metros, tres naves, viacrucis y cruz esculpidos en sal.
+---
+La Catedral de Sal de Zipaquirá es un templo subterráneo excavado en el interior de una mina de sal, a unos cuarenta kilómetros al norte de Bogotá. Los mineros acostumbraban rezar dentro de la montaña antes de empezar su jornada, y de esa tradición surgió una primera capilla que se inauguró en 1954. La estructura actual, reconstruida por completo a mediados de los años noventa, ha merecido el título de la primera maravilla de Colombia por considerarse una proeza de arquitectura y de ingeniería.
+
+El recorrido arranca con un túnel de trescientos ochenta y seis metros de longitud y trece de altura, que desciende por una galería iluminada hasta las tres naves principales. Allí, las catorce estaciones del viacrucis, la gran cruz de más de cuatro metros de altura y todas las figuras están talladas directamente en la sal. El efecto de las luces sobre las paredes de color blanco grisáceo crea una atmósfera que impresiona incluso a quienes no son creyentes.
+
+Además de los servicios religiosos, el complejo ofrece otras experiencias: el Museo de la Salmuera, que explica el proceso de extracción de la sal desde la época muisca; un espejo de agua; un sendero ecológico en el exterior y hasta un muro de escalada. Por su gran escala, el lugar también se ha convertido en destino para eventos corporativos y reuniones, y en ocasiones se organizan allí conciertos de música electrónica.
+
+Zipaquirá se encuentra a una hora de Bogotá saliendo por la Autopista Norte, ya sea en vehículo particular o en los buses que parten del Portal Norte de TransMilenio. El casco urbano del municipio tiene además un centro histórico agradable, con una plaza bien conservada y restaurantes de comida tradicional, de modo que muchos visitantes combinan ambos planes en el mismo día.
+
+Los horarios, las tarifas y los tipos de entrada cambian con el tiempo, por lo que conviene consultarlos en el sitio oficial antes de ir. Dentro de la mina hace fresco y hay humedad, así que una chaqueta ligera es útil, y el piso puede estar resbaladizo. Las personas con claustrofobia o dificultad para caminar largos tramos deben informarse sobre las condiciones del recorrido. Los fines de semana y los festivos hay más filas.

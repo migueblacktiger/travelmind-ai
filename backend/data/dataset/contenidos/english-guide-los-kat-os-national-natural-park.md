@@ -1,0 +1,11 @@
+resumen: Los Katíos National Natural Park, a UNESCO site in the Darién region of Chocó on the Panama border: Atrato wetlands, Tendal and Tilupo waterfalls and rich rainforest wildlife.
+---
+Los Katíos National Natural Park lies in the north of Chocó, at the point where Colombia meets Panama, in a region known as the Darién. It protects a mosaic of humid tropical forest, floodplains, swamps and low hills, with the lower Atrato River running along its edge. Few places in the Americas combine so many ecosystems in such a compact area, and the park has been recognised as a UNESCO World Heritage Site for its remarkable biodiversity.
+
+The region is a biological crossroads. Species from Central America and from the Andes mix here, which explains the presence of animals such as jaguars, giant anteaters, tapirs, howler monkeys and hundreds of bird species. The wetlands near the Atrato support caimans, turtles and large flocks of herons, while the forest canopy shelters macaws, toucans and many frogs. Botanists have also counted thousands of plant species, including a high number that exist nowhere else.
+
+The best-known corner for visitors is the area of the Tilupo and Tendal waterfalls. Tendal drops from a rocky wall into a cool natural pool, while Tilupo cascades down in several steps from a height of more than a hundred metres. Short trails lead through dense jungle to these falls, and with a guide it is easy to spot birds, butterflies and tracks of mammals along the way. Another route follows the river in motorised canoe, passing communities and floating vegetation.
+
+Access is usually from the town of Riosucio, on the Atrato, which is reached by boat or by road from the interior of Chocó and Antioquia. Because security conditions in this border zone can change, it is essential to check official advice and to contact the park authorities before planning any trip. Entering with a recognised guide and booking through local organisations is not only safer but also supports families who depend on conservation tourism.
+
+The climate is hot, wet and sticky. Light long-sleeved clothing, rain protection, strong insect repellent and sturdy waterproof boots are essential, and it is wise to carry a first-aid kit and enough drinking water. Walk quietly, keep distance from wildlife and carry out everything you bring with you.

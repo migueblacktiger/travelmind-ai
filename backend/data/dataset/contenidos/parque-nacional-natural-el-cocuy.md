@@ -1,0 +1,11 @@
+resumen: Mayor masa glaciar de Colombia, con más de 25 picos nevados entre 4.800 y 5.330 metros y tres senderos autorizados desde Güicán o El Cocuy.
+---
+La Sierra Nevada del Cocuy está formada por más de veinticinco picos cubiertos de hielo y nieve, distribuidos en dos cadenas montañosas de unos veinticinco kilómetros de longitud, con alturas que oscilan entre los 4.800 y los 5.330 metros sobre el nivel del mar. Es la mayor masa glaciar de Colombia y se encuentra en jurisdicción de Boyacá y Arauca. Para el pueblo indígena u'wa, que habita esta región, la sierra es un territorio sagrado.
+
+Por razones de conservación, solo hay tres senderos autorizados para visitar el parque. El sendero Ritacuba lleva hasta el borde del glaciar Ritacuba Blanco; el de la Laguna Grande de la Sierra conduce hasta el borde del glaciar del Pico Cóncavo; y el de Lagunillas Púlpito llega hasta el borde del glaciar del Púlpito del Diablo. En ningún caso se permite pisar ni tocar el hielo, porque los glaciares retroceden con rapidez y cualquier perturbación acelera su deterioro.
+
+Las caminatas atraviesan páramos con frailejones, lagunas de color intenso y valles glaciares, y son exigentes por la altitud. Quienes viajan desde zonas bajas deben dedicar uno o dos días a aclimatarse en los pueblos cercanos antes de subir, tomar mucha agua y reconocer los síntomas del mal de altura. Más allá de las caminatas, hay operadores que dan a conocer la cultura de los municipios que rodean la sierra.
+
+Al parque se accede por dos municipios: Güicán o El Cocuy. Desde Bogotá las distancias son similares, de unas ocho horas y media en carro, por la vía hacia Duitama y luego por municipios como Soatá, Boavita y San Mateo. Las condiciones de las vías y los accesos cambian, por lo que se recomienda consultar con anticipación las rutas disponibles.
+
+Los ingresos, los cupos, los guías obligatorios y los cierres temporales dependen de Parques Nacionales Naturales y de las comunidades del área, y han cambiado varias veces con el tiempo. Antes de planear el viaje conviene verificar el estado actual, contratar operadores autorizados y llevar equipo de alta montaña: capas térmicas, impermeable, guantes, gorro, gafas con protección solar y botas resistentes al frío.

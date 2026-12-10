@@ -1,0 +1,11 @@
+resumen: Cañón del Río Claro, en el Magdalena Medio antioqueño: aguas cristalinas entre paredes de mármol, cavernas, rafting, tubing y selva húmeda tropical.
+---
+A mitad de camino entre Medellín y Bogotá, en el Magdalena Medio antioqueño, el río Claro corta un cañón de rocas blancas de mármol con un agua tan transparente que hace honor a su nombre. La Reserva Natural Cañón del Río Claro protege este tramo y su entorno de bosque húmedo tropical, un ecosistema de calor, lluvias frecuentes y vegetación densa que contrasta con las ciudades de las montañas cercanas.
+
+Lo más llamativo es la geología. Las paredes del cañón están pulidas por el agua y forman formaciones calcáreas, y bajo la selva hay cavernas por las que se puede caminar con linterna o casco, acompañado de un guía. En su interior hay estalactitas, murciélagos y pequeñas pozas donde el visitante entiende cuánto tardan estas formas en construirse. La reserva también es hogar de monos aulladores, tucanes y mariposas, y en los árboles altos se oyen aves a primera hora.
+
+Para quienes buscan movimiento, el río ofrece varias opciones. El rafting recorre tramos con rápidos de dificultad moderada, el tubing en neumáticos permite dejarse llevar por corrientes más tranquilas y algunos operadores organizan saltos desde rocas bajas hacia pozas profundas. Quien prefiera algo suave puede limitarse a caminar por los senderos y bañarse en las zonas habilitadas. Todas las actividades acuáticas exigen chaleco salvavidas y seguir las indicaciones de los guías, y el caudal puede subir con las lluvias aguas arriba, de modo que ante dudas es mejor posponer el recorrido.
+
+La zona se visita con facilidad desde la autopista Medellín–Bogotá, y muchos viajeros la combinan con otras paradas de la región, como los parques temáticos o los pueblos ribereños del Magdalena. Existen alojamientos dentro y cerca de la reserva, desde cabañas hasta zonas de camping, y conviene hospedarse al menos una noche para no depender del reloj del retorno.
+
+Conviene llevar ropa de secado rápido, sandalias firmes que se amarren al pie, protector solar biodegradable y repelente. Dentro de la reserva se pide no dejar basura, no tocar las formaciones de las cuevas y evitar jabones o cremas que contaminen el agua, porque la limpieza del río es justamente su principal tesoro.

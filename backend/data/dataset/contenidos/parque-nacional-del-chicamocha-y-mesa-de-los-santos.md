@@ -1,0 +1,11 @@
+resumen: Parque temático de Santander con teleférico sobre el cañón, miradores y espacios gastronómicos, junto a la meseta agrícola de Los Santos.
+---
+El Parque Nacional del Chicamocha, conocido como Panachi, está ubicado en el borde del cañón y ofrece una de las mejores vistas de este enorme paisaje. Su elemento más famoso es el teleférico, que en un recorrido de media hora desciende y asciende el cañón hasta las inmediaciones del municipio de Los Santos, cruzando sobre el río a gran altura. Durante el trayecto se ven las paredes de roca, la vegetación seca y los pequeños caminos que bajan hasta el fondo.
+
+El parque combina la contemplación del paisaje con una oferta pensada para familias: restaurantes, tiendas de artesanías, espacios para espectáculos, atracciones y áreas de descanso con miradores. Por esta razón se visita muchas veces como paseo de medio día o de un día completo, y es una buena alternativa para quienes no quieren hacer caminatas exigentes pero sí desean tener una experiencia memorable del cañón.
+
+Al otro lado del cañón se encuentra la Mesa de los Santos, una meseta agrícola de clima más templado que el fondo del valle, con cultivos, fincas y vistas amplias hacia el cañón. Es un buen sitio para pasar la noche en alojamientos rurales, comer platos típicos santandereanos y caminar por caminos tranquilos, lejos del bullicio de las zonas más concurridas.
+
+El parque se encuentra a poco más de una hora de Bucaramanga por la vía que se dirige a Bogotá, después de atravesar los sectores de Los Curos y Pescadero. Se puede llegar en vehículo particular, en bus intermunicipal hasta el sector del cañón o con tours organizados desde Bucaramanga, que suelen incluir transporte y entradas. Quienes viajan por su cuenta deben tomar en cuenta que la vía tiene curvas largas.
+
+Los horarios, las tarifas, el funcionamiento del teleférico y las atracciones cambian con el tiempo, y a veces se suspenden por viento o mantenimiento, de modo que es recomendable consultar con anticipación. El sol es intenso en el cañón, por lo que se aconseja llevar sombrero, gafas y protector solar. Los fines de semana y los festivos hay mayor afluencia, así que conviene llegar temprano para evitar las filas más largas.

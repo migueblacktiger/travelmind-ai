@@ -1,0 +1,11 @@
+resumen: Cañón de más de 108.000 hectáreas en Santander, con caminos coloniales, miradores, parapente y senderos entre Los Santos, Jordán, Aratoca y Cepitá.
+---
+El Cañón del Chicamocha es un patrimonio geológico único en Colombia, tallado por el río del mismo nombre en las montañas de Santander. Su extensión supera las ciento ocho mil hectáreas, y sus paredes, que descienden más de un kilómetro desde las mesetas hasta el fondo, hacen de él uno de los cañones más profundos de Sudamérica. Hay muchas formas de conectarse con este paisaje, y cada una ofrece una perspectiva distinta.
+
+Se puede recorrer a pie por los caminos coloniales que lo atraviesan, bordear en carro por su empinada carretera, escalar sus paredes de roca, verlo desde un teleférico o sobrevolarlo en parapente. Cada actividad requiere operadores autorizados y condiciones meteorológicas favorables, porque el viento en el cañón puede ser muy fuerte y las vías se cierran en caso de derrumbes. Los vuelos suelen hacerse en las horas de la mañana, cuando las corrientes son más estables.
+
+Entre los municipios de Cepitá, Aratoca, Los Santos y Jordán se encuentran numerosos miradores y senderos heredados de los antiguos caminos indígenas y coloniales. Uno de los más conocidos conecta a Los Santos con Jordán, y permite caminar durante horas entre cactus, arbustos espinosos y pequeñas fincas, con vistas que cambian a cada curva. El Parque Nacional del Chicamocha concentra la oferta turística más desarrollada, y los pueblos cercanos ofrecen alojamiento en casas rurales.
+
+El cañón se encuentra a poco más de una hora de Bucaramanga por la vía que se dirige a Bogotá. Desde allí se puede llegar en transporte privado, en bus intermunicipal o con tours que incluyen traslados. También se puede ver desde la carretera que conduce a San Gil, con varios puntos para detenerse y tomar fotografías.
+
+El clima es seco y caluroso en el fondo, con temperaturas elevadas durante el día, mientras que en las partes altas es más fresco. Conviene llevar sombrero, protector solar, ropa ligera y agua en abundancia, y evitar las caminatas largas en las horas de más calor. Quienes manejan por la vía deben hacerlo con precaución, porque las curvas son cerradas y a veces hay niebla o derrumbes pequeños.

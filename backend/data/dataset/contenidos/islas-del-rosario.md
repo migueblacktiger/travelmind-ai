@@ -1,0 +1,11 @@
+resumen: Islas del Rosario, archipiélago coralino frente a Cartagena: aguas turquesa, arrecifes, snorkel, buceo y oceanario dentro del parque Corales del Rosario y San Bernardo.
+---
+Frente a la costa de Cartagena, a poco más de una hora en lancha, se extiende el archipiélago de las Islas del Rosario, un conjunto de pequeñas islas y cayos coralinos rodeados de agua turquesa. Hace parte del Parque Nacional Natural Corales del Rosario y San Bernardo, un área protegida que resguarda arrecifes de coral, praderas de pastos marinos y manglares, y que sirve de refugio a peces, tortugas, erizos y numerosas aves marinas.
+
+El principal atractivo para el visitante es el mar. Con una máscara de snorkel basta para ver peces de colores entre corales y esponjas, y con curso de buceo se llega a paredes y pecios sumergidos donde se agrupan especies más grandes. Las aguas son claras y calmas, de modo que resultan adecuadas para viajeros de distintas edades. En el archipiélago hay un oceanario, en una de las islas, que muestra tiburones, rayas y delfines en estanques y es una parada frecuente de los tours de día.
+
+Otras actividades incluyen paseos en kayak, estancias de playa en islas privadas y noches en cabañas sencillas sobre arena blanca. Quienes se animan a dormir pueden ver en noches oscuras el plancton luminiscente en el agua, una experiencia llamativa que ocurre en pocos sitios. Las comidas son sobre todo de pescado frito, arroz de coco y patacones, servidas en restaurantes pequeños y de estilo familiar.
+
+Las excursiones de un día salen desde la bahía de Cartagena, y los operadores ofrecen opciones con almuerzo, equipos de snorkel y traslados incluidos. Por ser un destino masivo, es importante comparar condiciones y elegir operadores formales que respeten las normas del parque, como no tocar los corales, no alimentar los peces y no arrojar residuos.
+
+La luz es muy intensa y el sol refleja en el agua, así que se aconseja usar protector solar compatible con el ecosistema marino, camiseta de manga larga y sombrero. La temporada seca suele traer mejores condiciones para navegar, aunque en meses de lluvia o vientos fuertes las salidas pueden cancelarse. Si es posible, conviene escoger días entre semana y partir temprano para disfrutar la zona antes de que lleguen las lanchas más numerosas.

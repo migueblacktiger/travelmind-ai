@@ -1,0 +1,11 @@
+resumen: Bahía Portete, a sheltered bay in Wayuu territory in northern La Guajira, where desert meets sea; mangroves, dunes, rancherías and a national park led by the community.
+---
+Bahía Portete lies in the far north of La Guajira, on the Caribbean coast, in a landscape where red desert, low scrub and clear green water meet. It is Wayuu territory, and the bay, known in the Wayuu language as Kaurrele, is both a living space and a place of deep cultural meaning. The area belongs to the Bahía Portete National Natural Park, which was created together with the community and protects mangroves, lagoons, sand dunes and dry forest.
+
+The scenery is unlike the rest of Colombia. Wide salt flats mirror the sky, sand dunes slip down to the beach and thin lines of mangrove hold the shore against the wind. Flamingos, herons, pelicans and other seabirds feed in shallow waters, while goats and donkeys wander between low houses. The wind blows constantly and has made the area popular with people who enjoy sailing and kitesurfing, though the services for those activities are modest.
+
+Wayuu families live in dispersed settlements called rancherías, built around a house, a kitchen and a place for hammocks. Weaving is a key part of their culture, and women produce bags known as mochilas, as well as colourful hammocks, using patterns that carry meaning. Buying directly from the artisans is a respectful way to support the local economy. The community has also lived through hard times, including a violent attack in 2004, and this history is remembered with care. Visitors are asked to listen with respect and not to treat tragedy as a spectacle.
+
+Most trips begin in Uribia or in Riohacha and continue in four-wheel-drive vehicles over sandy tracks, often with a guide who speaks Wayuu and Spanish. It is also common to combine the visit with Cabo de la Vela and Punta Gallinas, the northernmost point of South America. Distances are long and roads are not marked, so travelling without a local guide is not advisable.
+
+The sun is intense and water is scarce, so wear a wide-brimmed hat, long light clothing and sunscreen, and bring more drinking water than you think you need. Ask before taking photographs, carry small bills for purchases and accept that schedules will be flexible.

@@ -1,0 +1,11 @@
+resumen: Malpelo Island, a remote Pacific rock and UNESCO World Heritage fauna sanctuary where divers meet hammerhead and silky sharks; visits are by dive liveaboard only.
+---
+Malpelo is a rocky island rising out of the eastern Pacific, roughly five hundred kilometres west of the Colombian port of Buenaventura. It is barely a kilometre long, bare and steep, with cliffs that fall straight into deep water. The island and the sea around it form the Malpelo Fauna and Flora Sanctuary, one of the largest no-fishing marine reserves in the tropical eastern Pacific, and it has been inscribed as a UNESCO World Heritage Site because of its marine life.
+
+Most travellers will never set foot on the rock. Landing is restricted, and the only people living there are a small detachment of Colombian military personnel who watch over the area. What makes it famous is what lives beneath the surface. Divers come for schools of scalloped hammerhead sharks that gather in the hundreds, as well as silky sharks, big groupers, eagle rays and, with luck, whale sharks passing through. The nutrient-rich currents that surround the island sustain this abundance, and the lack of fishing pressure lets populations stay healthy.
+
+Reaching Malpelo is an expedition rather than a day trip. Authorised liveaboard boats leave from Buenaventura or from Panama and spend roughly a day and a half at sea before arriving. The crossing can be rough, and trips run for about a week so that guests can dive several times a day in clean, cold water. Currents are strong and visibility changes quickly, which is why the sanctuary is recommended for advanced divers with solid experience in open-water conditions.
+
+Before booking, check that the operator holds the permits issued by the national parks authority and that the boat carries safety equipment, oxygen and a qualified crew. Spaces are limited and the number of dive visits is controlled, so planning several months ahead is common.
+
+Pack seasickness medication, a thick wetsuit, a surface marker buoy and a good dive computer. Aboard, the routines are simple: diving, eating, sleeping and briefings. If you want a comfortable travel experience this is not the place, but for people who value wild seascapes and the thrill of seeing sharks gather in open water, few places in the world compare with it.

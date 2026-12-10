@@ -1,0 +1,11 @@
+resumen: Ciénaga de Mallorquín, a coastal lagoon and mangrove ecopark on the outskirts of Barranquilla, where river and sea meet; birdwatching, boardwalks and fishing culture.
+---
+On the western edge of Barranquilla, tucked between the mouth of the Magdalena River and the Caribbean Sea, lies the Ciénaga de Mallorquín, a coastal lagoon fringed by mangroves. It is a brackish ecosystem, where fresh water from rivers mixes with salt water from the sea, and it is one of the few natural areas that remain within reach of a large Colombian city. For many years the lagoon suffered from pollution and urban pressure, but recovery efforts have transformed part of it into an ecological park.
+
+Walking along the wooden boardwalks and viewpoints built at the park, you can observe the layers of mangrove life. Red and black mangroves anchor the muddy shore with arching roots, crabs scurry across the mud, and fish and shrimp find shelter among the tangled stems. The lagoon attracts herons, egrets, ibises, kingfishers and even migratory birds that arrive in the northern winter, so a pair of binoculars is very useful. Early morning and late afternoon are the best times for wildlife and for softer light.
+
+The lagoon is also a working landscape. Fishers still launch small boats to collect fish, and nearby communities have used the area for generations. Some local groups offer guided tours in canoes, explaining how the tide changes the water, why mangroves protect the coast and what threatens them. Listening to those who depend on the lagoon for their income gives a clearer sense of why conservation matters.
+
+Getting there is simple from the centre of Barranquilla by car or taxi, and it makes a good half-day trip combined with the old pier of Puerto Colombia or the beaches by the river mouth at Bocas de Ceniza. Wind is steady along this stretch of coast, which makes the area popular with kite flyers, while the beaches near the river mouth are not recommended for swimming because of currents.
+
+Take a hat, sunscreen, insect repellent and drinking water, since shade is limited and the heat can be strong. Keep to the trails, do not feed the animals and bring any waste back with you, so that the lagoon continues to recover.

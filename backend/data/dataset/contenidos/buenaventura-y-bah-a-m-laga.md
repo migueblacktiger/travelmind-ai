@@ -1,0 +1,11 @@
+resumen: Buenaventura, principal puerto del Pacífico colombiano, y bahía Málaga: ballenas jorobadas, playas de La Barra y Ladrilleros, manglares y cocina del litoral.
+---
+Buenaventura es el mayor puerto marítimo de Colombia sobre el océano Pacífico, y por sus muelles pasa buena parte del comercio exterior del país. La ciudad tiene un carácter muy propio, con una población mayoritariamente afrodescendiente, música de marimba y cantos tradicionales, y una gastronomía basada en pescados, mariscos, coco y hierbas de la región. Platos como el tapao, el encocado de pescado o los pasteles de piangua muestran el sabor de la costa.
+
+Desde Buenaventura se accede a bahía Málaga, una ensenada rodeada de selva, manglares y acantilados que hace parte del Parque Nacional Natural Uramba Bahía Málaga. Entre mediados del año y comienzos del otoño, las ballenas jorobadas llegan desde el sur del continente para parir y criar a sus ballenatos en estas aguas calmas, y los avistamientos se realizan con operadores locales, en lanchas que mantienen distancia y velocidad reducida. Presenciar el salto de una ballena de varias toneladas es una de las imágenes más impresionantes que ofrece el litoral colombiano.
+
+La zona ofrece además playas de arena oscura, como La Barra y Ladrilleros, con alojamientos pequeños de gestión familiar, cabañas junto al mar y restaurantes sencillos. También hay recorridos por manglares y esteros, observación de aves, baños en cascadas de agua dulce y excursiones nocturnas para ver el mar iluminado por organismos brillantes. Las mareas son altas y cambian la apariencia de la costa, así que los guías suelen organizar las salidas según el horario del agua.
+
+Llegar requiere planificación. Desde la ciudad se toma una lancha que recorre la costa hacia el norte, y la tarifa y la salida dependen del estado del mar. Las lluvias abundantes del Pacífico pueden aplazar viajes, y por motivos de seguridad es recomendable informarse sobre la situación del puerto y de las rutas antes de decidir las fechas.
+
+Al empacar, vale la pena priorizar ropa ligera, un impermeable de calidad, calzado que se moje sin problema, repelente y una bolsa estanca. Contratar alojamientos y guías locales ayuda a que el turismo beneficie a los consejos comunitarios que cuidan estos territorios, y respetar las reglas de avistamiento protege a los animales.

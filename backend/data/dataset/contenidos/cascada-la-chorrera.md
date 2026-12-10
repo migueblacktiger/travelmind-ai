@@ -1,0 +1,11 @@
+resumen: Cascada de unos 590 metros en Choachí, a 45 minutos de Bogotá, con rutas ecoturísticas comunitarias, canopy, torrentismo y camping.
+---
+La cascada La Chorrera, en el municipio de Choachí, Cundinamarca, se presenta con sus cerca de quinientos noventa metros como la más alta del país. Durante años permaneció como un paraje casi anónimo, y su potencial turístico solo comenzó a consolidarse en 2007, cuando cincuenta familias del municipio se organizaron para explorar la posibilidad de ofrecer recorridos ecoturísticos y proteger el lugar.
+
+De esa iniciativa nacieron varias rutas que atraviesan bosques, cuevas y otras cascadas, y que explican la historia de la región, su papel como lugar de paso de comerciantes que llegaban a Cundinamarca desde otras zonas, las especies que habitan el ecosistema local y hasta la función de La Chorrera como escenario de rituales muiscas. Los guías son personas del propio municipio, de modo que el recorrido combina naturaleza con conversación y relatos de la vida rural.
+
+Además de caminar, existe la posibilidad de practicar canopy y torrentismo, es decir, descender cascadas con cuerdas, siempre con operadores autorizados y equipo de seguridad. También hay una zona de camping para quienes desean pasar la noche, escuchar el agua y ver el amanecer entre la neblina. En los alrededores se pueden observar aves, orquídeas y helechos propios del bosque altoandino, así como pequeños arroyos que alimentan la caída principal.
+
+Choachí se encuentra a unos cuarenta y cinco minutos de Bogotá por la vía que conduce al santuario de la Virgen de Guadalupe. Se recorre hasta el kilómetro veintisiete, donde se toma el desvío hacia la vereda La Victoria. También se puede llegar en transporte público saliendo desde el parque Tercer Milenio, aunque el último tramo suele requerir un servicio local o una caminata.
+
+Por la altitud y la humedad, el clima es fresco y cambiante, con niebla y lluvia frecuente, así que se recomienda llevar impermeable, ropa de abrigo y botas con buen agarre. Las condiciones de los senderos y las actividades de aventura dependen del caudal, de modo que conviene confirmar con los operadores locales. Respetar los senderos y comprar servicios a la comunidad ayuda a mantener un proyecto que nació de los propios habitantes.

@@ -1,0 +1,11 @@
+resumen: Basílica neogótica sobre el cañón del río Guáitara, en Ipiales, levantada entre 1916 y 1949 en el lugar de una aparición mariana de 1754.
+---
+El Santuario de Las Lajas es una basílica de estilo neogótico que se alza sobre el cañón del río Guáitara, en el municipio de Ipiales, Nariño, rodeada por las lajas, piedras grises, planas y anchas que dan nombre al lugar. Según la creencia, en 1754 la Virgen del Rosario se apareció en una de ellas, y desde entonces el sitio se convirtió en un importante lugar de peregrinación para devotos de Colombia y de Ecuador.
+
+La historia de la construcción es larga. El santuario empezó como una pequeña choza de madera que protegía la imagen, luego se levantó una capilla de mayor tamaño, y el templo tal como se conoce hoy fue construido entre 1916 y 1949. Su fachada de piedra, sus torres y su puente que cruza el cañón le dan un aspecto de castillo europeo, y desde los miradores cercanos se ve el contraste entre la piedra gris, las laderas verdes y el río, que corre muy abajo.
+
+Dentro de la basílica, la roca de la laja forma parte del altar, y en las paredes de la escalera y los corredores hay placas de agradecimiento dejadas por los fieles durante décadas, de modo que la visita es también una forma de conocer cómo se vive la fe en la región. Aunque el sitio es religioso, muchos viajeros llegan por el paisaje y por la arquitectura.
+
+Ipiales está cerca de la frontera con Ecuador, y al otro lado se encuentra la ciudad de Tulcán, famosa por su cementerio de arbustos esculpidos. Esto hace que muchos viajeros combinen ambas visitas en un mismo viaje. Para llegar desde Pasto se puede tomar un bus a Ipiales, un viaje de aproximadamente dos horas, y de allí un taxi o un colectivo hasta el santuario, que queda a unos quince minutos.
+
+Ipiales está a casi tres mil metros de altitud, y la temperatura promedio en el santuario ronda los doce grados, con viento y neblina frecuentes, por lo que se aconseja llevar abrigo. Conviene respetar el carácter religioso del sitio: vestir de forma discreta, hablar en voz baja y pedir permiso antes de fotografiar a las personas durante las ceremonias. En fechas de fiesta religiosa el lugar se llena de peregrinos.

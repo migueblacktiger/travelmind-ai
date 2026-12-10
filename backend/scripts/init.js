@@ -1,79 +1,36 @@
-import { validators, indexes } from '../src/schema.js';
 import { connectDb, getDb } from '../src/db.js';
-import { buildSeed } from '../src/seed-data.js';
+import { ingestDataset } from './ingest.js';
+import { ensureCollections } from './ensure-collections.js';
 
-const COLLECTION_NAMES = Object.keys(validators);
-
-export async function ensureCollections(db) {
-  const existentes = new Set((await db.listCollections().toArray()).map((item) => item.name));
-
-  for (const name of COLLECTION_NAMES) {
-    const validator = {
-      validator: validators[name],
-      validationLevel: 'strict',
-      validationAction: 'error'
-    };
-
-    if (!existentes.has(name)) {
-      await db.createCollection(name, validator);
-    } else {
-      await db.command({
-        collMod: name,
-        validator: validators[name],
-        validationLevel: 'strict',
-        validationAction: 'error'
-      });
-    }
-
-    for (const index of indexes[name] || []) {
-      await db.collection(name).createIndex(index.keys, index.options);
-    }
+/** Copia `categoria` del documento padre a sus chunks (filter de vidx_chunks). Idempotente: solo toca los que no la tienen. */
+export async function backfillCategoriaChunks(db) {
+  const docs = await db.collection('documentos').find({}, { projection: { 'metadatos.categoria': 1 } }).toArray();
+  let actualizados = 0;
+  for (const d of docs) {
+    const categoria = d.metadatos?.categoria;
+    if (!categoria) continue;
+    const r = await db.collection('chunks').updateMany({ doc_id: d._id, categoria: { $exists: false } }, { $set: { categoria } });
+    actualizados += r.modifiedCount;
   }
+  return actualizados;
 }
 
-export async function seedDatabase(db, { reset = false } = {}) {
-  if (reset) {
-    for (const name of COLLECTION_NAMES) {
-      await db.collection(name).deleteMany({});
-    }
-  }
-
-  const pendientes = await db.collection('documentos').countDocuments();
-  if (pendientes > 0 && !reset) {
-    return { seeded: false, documentos: pendientes };
-  }
-
-  const seed = buildSeed();
-  await db.collection('documentos').insertMany(seed.documentos);
-  await db.collection('imagenes').insertMany(seed.imagenes);
-  await db.collection('chunks').insertMany(seed.chunks);
-  await db.collection('usuarios').insertMany(seed.usuarios);
-  await db.collection('consultas').insertMany(seed.consultas);
-
-  return {
-    seeded: true,
-    documentos: seed.documentos.length,
-    imagenes: seed.imagenes.length,
-    chunks: seed.chunks.length,
-    usuarios: seed.usuarios.length,
-    consultas: seed.consultas.length
-  };
-}
-
-export async function initDatabase({ reset = false, seedIfEmpty = true } = {}) {
+// La inicialización es segura y repetible; no vacía colecciones ni borra embeddings o experimentos.
+export async function initDatabase({ seedIfEmpty = true } = {}) {
   const db = getDb();
-  await ensureCollections(db);
-  if (reset || seedIfEmpty) {
-    return seedDatabase(db, { reset });
+  let resultado;
+  if (seedIfEmpty) resultado = await ingestDataset();
+  else {
+    await ensureCollections(db);
+    resultado = { seeded: false };
   }
-  return { seeded: false };
+  return { ...resultado, chunks_categoria_rellenada: await backfillCategoriaChunks(db) };
 }
 
 const isMain = process.argv[1]?.replaceAll('\\', '/').endsWith('scripts/init.js');
 if (isMain) {
-  const reset = process.argv.includes('--reset');
   await connectDb();
-  const result = await initDatabase({ reset, seedIfEmpty: true });
-  console.log('Inicialización completada:', result);
+  const result = await initDatabase({ seedIfEmpty: true });
+  console.log('Inicialización/ingesta completada:', result);
   process.exit(0);
 }

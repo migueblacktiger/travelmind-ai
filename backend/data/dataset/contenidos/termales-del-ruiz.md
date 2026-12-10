@@ -1,0 +1,11 @@
+resumen: Termales del Ruiz, aguas calientes de origen volcánico en el páramo de Caldas, en la ladera del Nevado del Ruiz y dentro del Parque Los Nevados.
+---
+A unos cuarenta kilómetros de Manizales, en la vía que sube hacia el Parque Nacional Natural Los Nevados, el páramo esconde un oasis tibio: los Termales del Ruiz. Allí el agua se calienta en el subsuelo del volcán Nevado del Ruiz y emerge entre rocas rojizas y mineralizadas, formando pozas en las que se puede nadar mientras alrededor sopla el aire helado de más de tres mil metros de altitud. El contraste térmico es lo que hace memorable el lugar.
+
+El Nevado del Ruiz es un volcán activo, y su historia es inseparable de la de la región. En 1985 una erupción produjo avalanchas de lodo que destruyeron el pueblo de Armero, en el Tolima, una de las peores tragedias naturales del país. Desde entonces el volcán se vigila de forma permanente, y la actividad se informa públicamente mediante un sistema de alertas por colores. Antes de viajar es útil consultar ese estado, porque en ciertos periodos el acceso al parque y a sectores de alta montaña se limita.
+
+El camino hacia los termales atraviesa un paisaje que va cambiando de bosque andino a páramo abierto. Se ven frailejones plateados, pajonales, pequeñas quebradas y, en días claros, la cumbre nevada del volcán, aunque el glaciar se ha reducido mucho en las últimas décadas. Con algo de fortuna se avistan aves de altura, como los colibríes de páramo y los cóndores en los sectores más altos del parque.
+
+Los termales están organizados en piscinas de distintas temperaturas, de modo que cada persona escoge el nivel de calor que tolera. Es recomendable alternar baños cortos con pausas, tomar agua y evitar la inmersión larga si se tiene presión alta, problemas del corazón o embarazo. La altura puede provocar mareo, dolor de cabeza o cansancio, por lo que suele ser mejor pasar una noche en Manizales antes de subir.
+
+La temperatura exterior puede bajar de golpe, así que valen la pena un abrigo grueso, gorro, guantes y una muda seca para después del baño. Las lluvias y la niebla son frecuentes en la tarde, y la vía puede cerrarse en días de mal tiempo, por lo cual conviene salir temprano y tener flexibilidad en el plan.

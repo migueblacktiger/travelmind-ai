@@ -1,0 +1,11 @@
+resumen: Popayán, ciudad blanca del Cauca: procesiones de Semana Santa reconocidas por la UNESCO y una cocina patrimonial de empanadas de pipián, carantantas y dulces.
+---
+Popayán, capital del Cauca, se conoce como la ciudad blanca por el color de sus fachadas coloniales, que se alinean en calles empedradas y plazas de iglesias antiguas. Fundada en el siglo dieciséis, fue durante la época colonial una ciudad de familias influyentes, de universidad y de convento, y ese pasado se conserva en un centro histórico cuidadosamente mantenido, aun después del terremoto de 1983 que dañó buena parte de sus edificios.
+
+Su fama mundial viene de la Semana Santa. Las procesiones se celebran desde hace siglos y recorren el centro histórico en las noches de la semana, con imágenes religiosas talladas que portan cargueros sobre andas y que se acompañan con velas, música y silencio. Esta tradición fue incluida por la UNESCO en la lista del patrimonio cultural inmaterial de la humanidad, y cada año atrae a viajeros de todo el país y del exterior. Quien quiera asistir debe reservar alojamiento con mucha antelación y prepararse para multitudes.
+
+La otra gran razón para visitar Popayán es su cocina. La ciudad fue la primera de América Latina en recibir de la UNESCO el título de ciudad de la gastronomía, un reconocimiento a una tradición que mezcla herencias indígenas, españolas y africanas. Entre los platos más conocidos están las empanadas de pipián, rellenas de papa y maní y acompañadas de ají; los tamales de pipián; las carantantas, hechas con maíz tostado; y el sango de maíz. También son típicos los dulces de leche, las brevas y las cocadas, que se compran en tiendas del centro.
+
+Cada año se organiza un festival gastronómico con cocineras tradicionales, chefs jóvenes y demostraciones que permiten entender la riqueza de la despensa caucana. Fuera de esa fecha, los mercados y las fondas son una buena manera de acercarse a la comida cotidiana.
+
+Para recorrer el centro basta con calzado cómodo, porque las calles son planas y el área histórica se cubre a pie. En Semana Santa hay que contar con cierres de calles y filas largas, y en otras épocas el clima fresco de la tarde invita a sentarse con un café y una empanada. Desde Popayán también se organizan visitas al Parque Puracé y a pueblos cercanos como Silvia, de tradición indígena misak.

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "E01", "tipo": "dato_puntual", "idioma": "es", "docs": ["jeric"],
+    "pregunta": "¿Quién nació en Jericó y qué reconocimiento de la Iglesia católica recibió?",
+    "ground_truth": "En Jericó nació Laura Montoya, la madre Laura, que fue declarada santa por la Iglesia católica en 2013 y es la primera santa nacida en Colombia."
+  },
+  {
+    "id": "E02", "tipo": "restricciones", "idioma": "es", "docs": ["termales-del-ruiz"],
+    "pregunta": "¿Qué precauciones debo tomar en los Termales del Ruiz?",
+    "ground_truth": "Conviene alternar baños cortos con pausas, tomar agua y evitar la inmersión larga si se tiene presión alta, problemas del corazón o embarazo. La altura puede causar mareo, dolor de cabeza o cansancio, por lo que es mejor pasar una noche en Manizales antes de subir. También hay que llevar abrigo grueso, gorro, guantes y una muda seca, y consultar el estado del volcán, porque el acceso puede limitarse."
+  },
+  {
+    "id": "E03", "tipo": "dato_puntual", "idioma": "es", "docs": ["purac-y-termales-de-coconuco"],
+    "pregunta": "¿Cuánto tarda llegar a Coconuco desde Popayán y qué pueblo indígena habita la región?",
+    "ground_truth": "Desde Popayán, la carretera hacia Coconuco toma aproximadamente una hora. La región es territorio del pueblo indígena kokonuko."
+  },
+  {
+    "id": "E04", "tipo": "recomendaciones_practicas", "idioma": "es", "docs": ["parque-nacional-natural-utr-a"],
+    "pregunta": "¿Qué conviene llevar al Parque Nacional Natural Utría?",
+    "ground_truth": "Conviene llevar un impermeable de buena calidad, repelente, linterna, ropa que seque rápido y calzado que pueda mojarse."
+  },
+  {
+    "id": "E05", "tipo": "temporal", "idioma": "es", "docs": ["parque-nacional-natural-utr-a"],
+    "pregunta": "¿En qué meses se pueden observar ballenas jorobadas desde el Parque Utría?",
+    "ground_truth": "Entre julio y octubre las ballenas jorobadas llegan al Pacífico colombiano para aparearse y criar, y desde la costa del parque se organizan salidas de observación con operadores locales."
+  },
+  {
+    "id": "E06", "tipo": "como_llegar", "idioma": "es", "docs": ["parque-arv"],
+    "pregunta": "¿Cómo se llega al Parque Arví desde Medellín?",
+    "ground_truth": "Se toma el metro hasta la estación Acevedo y allí se hace transbordo al cable aéreo, que asciende hasta la estación Arví, a más de dos mil metros de altitud."
+  },
+  {
+    "id": "E07", "tipo": "varios_datos", "idioma": "es", "docs": ["ciudad-perdida"],
+    "pregunta": "¿Cuánto dura la caminata a Ciudad Perdida y es obligatorio ir con guía?",
+    "ground_truth": "La caminata suele durar entre cuatro y seis días, entre ida y vuelta, con noches en campamentos. Es obligatorio ir con guías autorizados, y los tours los operan en su mayor parte comunidades locales. Para llegar a las terrazas principales hay que subir cerca de mil doscientos escalones de piedra."
+  },
+  {
+    "id": "E08", "tipo": "varios_datos", "idioma": "es", "docs": ["catedral-de-sal-de-zipaquir"],
+    "pregunta": "¿Qué es la Catedral de Sal de Zipaquirá y a qué distancia queda de Bogotá?",
+    "ground_truth": "Es un templo subterráneo excavado en el interior de una mina de sal, a unos cuarenta kilómetros al norte de Bogotá. Una primera capilla se inauguró en 1954 y la estructura actual se reconstruyó a mediados de los años noventa. El recorrido empieza con un túnel de trescientos ochenta y seis metros de longitud."
+  },
+  {
+    "id": "E09", "tipo": "descripcion", "idioma": "es", "docs": ["desierto-de-la-tatacoa"],
+    "pregunta": "¿Cuáles son las dos zonas del desierto de la Tatacoa y cómo se diferencian?",
+    "ground_truth": "Cuzco es la parte de color rojizo, con cárcavas y formaciones de arcilla que cambian de tono según la luz. Los Hoyos es la zona gris, con laberintos de arena que se parecen a la superficie de la luna. Para recorrerlas se necesita un guía."
+  },
+  {
+    "id": "E10", "tipo": "descripcion", "idioma": "es", "docs": ["comuna-13"],
+    "pregunta": "¿Qué se puede ver en la Comuna 13 de Medellín y cómo se llega en metro?",
+    "ground_truth": "Se recorre a pie una galería al aire libre de grafitis que cuenta la historia del conflicto, y están las escaleras eléctricas construidas en 2010 en el sector de Las Independencias. Para llegar, la estación San Javier del Metro de Medellín queda en la parte baja de la comuna."
+  },
+  {
+    "id": "E11", "tipo": "historia", "idioma": "es", "docs": ["guatavita-y-su-laguna"],
+    "pregunta": "¿Qué importancia tiene la Laguna de Guatavita para la leyenda de El Dorado?",
+    "ground_truth": "La laguna fue epicentro religioso de la comunidad muisca. Según la tradición, el nuevo cacique se cubría de oro en polvo y se sumergía en sus aguas mientras la comunidad arrojaba ofrendas de oro y esmeraldas, imagen que dio origen a la leyenda de El Dorado."
+  },
+  {
+    "id": "E12", "tipo": "como_llegar", "idioma": "es", "docs": ["mompox"],
+    "pregunta": "¿Cómo se llega a Mompox desde Cartagena?",
+    "ground_truth": "Se toma un autobús desde Cartagena hasta Magangué y luego una embarcación hasta Mompox, un viaje de alrededor de cuarenta y cinco minutos."
+  },
+  {
+    "id": "E13", "tipo": "descripcion", "idioma": "es", "docs": ["mompox"],
+    "pregunta": "¿Por qué es famoso Mompox y cuándo se celebra su fiesta más conocida?",
+    "ground_truth": "Mompox es un pueblo colonial a orillas del río Magdalena declarado patrimonio de la humanidad por la Unesco, y fue la primera población en declararse independiente de España. Es conocido por las procesiones de Semana Santa, que se celebran desde 1564."
+  },
+  {
+    "id": "E14", "tipo": "cultura", "idioma": "es", "docs": ["cabo-de-la-vela"],
+    "pregunta": "¿Qué pueblo habita el Cabo de la Vela y qué actividades se practican allí?",
+    "ground_truth": "Es territorio del pueblo wayúu, que organiza el hospedaje en rancherías donde se duerme en chinchorros. Allí se practican kitesurf y windsurf por los vientos constantes del Caribe, y se visitan sitios como el Pilón de Azúcar, el Cerro Kamaichi y la playa Ojo de Agua."
+  },
+  {
+    "id": "E15", "tipo": "restricciones", "idioma": "es", "docs": ["tierradentro"],
+    "pregunta": "¿Qué son los hipogeos de Tierradentro y qué está prohibido hacer en el parque?",
+    "ground_truth": "Los hipogeos son tumbas subterráneas excavadas en la roca, a las que se desciende por escaleras talladas, con paredes y techos decorados con motivos geométricos en rojo y negro. En el parque se prohíbe tocar las pinturas, usar flash y salir de los senderos señalizados."
+  },
+  {
+    "id": "E16", "tipo": "ingles_equipamiento", "idioma": "en", "docs": ["english-guide-suesca-climbing-cliffs"],
+    "pregunta": "What should I pack for a climbing trip to Suesca?",
+    "ground_truth": "Pack climbing shoes, a helmet, water, sunscreen and a warm layer for the evening, when temperatures fall quickly. If you are not a climber, a good pair of hiking shoes is enough to explore the trails."
+  },
+  {
+    "id": "E17", "tipo": "ingles_descripcion", "idioma": "en", "docs": ["english-guide-malpelo-island"],
+    "pregunta": "Why do divers go to Malpelo and what level of experience is recommended?",
+    "ground_truth": "Divers go to see schools of scalloped hammerhead sharks that gather in the hundreds, as well as silky sharks, big groupers, eagle rays and sometimes whale sharks. Because currents are strong and visibility changes quickly, the sanctuary is recommended for advanced divers with solid experience in open-water conditions."
+  },
+  {
+    "id": "E18", "tipo": "ingles_historia", "idioma": "en", "docs": ["english-guide-san-basilio-de-palenque"],
+    "pregunta": "Who founded San Basilio de Palenque and what language do its people speak?",
+    "ground_truth": "San Basilio de Palenque was founded in the seventeenth century by people who had escaped enslavement, led by Benkos Biohó, and the Spanish Crown acknowledged its freedom in 1713. Its people speak Palenquero, a creole language that blends Spanish with words and structures from Bantu languages of Central Africa."
+  },
+  {
+    "id": "E19", "tipo": "ingles_restricciones", "idioma": "en", "docs": ["english-guide-serran-a-de-chiribiquete"],
+    "pregunta": "Can tourists visit Chiribiquete National Park?",
+    "ground_truth": "No, Chiribiquete is not open to ordinary tourism. Visits are limited to scientific work, official monitoring and activities authorised by the national parks authority with Indigenous consent. Visitors can instead take guided trips to other archaeological sites and rock paintings in the Guaviare region."
+  },
+  {
+    "id": "E20", "tipo": "varios_datos", "idioma": "es", "docs": ["ca-n-del-chicamocha"],
+    "pregunta": "¿Qué tan profundo es el Cañón del Chicamocha y qué actividades se pueden hacer?",
+    "ground_truth": "Sus paredes descienden más de un kilómetro desde las mesetas hasta el fondo, y su extensión supera las ciento ocho mil hectáreas. Se puede recorrer a pie por caminos coloniales, verlo desde un teleférico, escalar sus paredes o sobrevolarlo en parapente, siempre con operadores autorizados."
+  },
+  {
+    "id": "E21", "tipo": "como_llegar", "idioma": "es", "docs": ["isla-gorgona"],
+    "pregunta": "¿Desde dónde se llega a la isla Gorgona y cuánto dura el viaje?",
+    "ground_truth": "Solo hay dos puntos de salida: Guapi, en el Cauca, y Buenaventura, en el Valle del Cauca. Desde Guapi el recorrido en lancha dura aproximadamente una hora y media, y desde Buenaventura unas cuatro horas. Es necesario contratar un operador turístico con anticipación."
+  },
+  {
+    "id": "E22", "tipo": "comparacion", "idioma": "es", "docs": ["termales-del-ruiz", "purac-y-termales-de-coconuco"],
+    "pregunta": "Compara la altitud y el entorno de los Termales del Ruiz y de los termales de Coconuco.",
+    "ground_truth": "Los Termales del Ruiz están en el páramo, a unos cuarenta kilómetros de Manizales y a más de tres mil metros de altitud, calentados por el volcán Nevado del Ruiz. Los de Coconuco están al oriente de Popayán, junto al volcán Puracé, que supera los cuatro mil seiscientos metros, rodeados de vegetación fría de montaña en el Parque Nacional Natural Puracé."
+  },
+  {
+    "id": "E23", "tipo": "varios_documentos", "idioma": "es", "docs": ["parque-arv", "comuna-13"],
+    "pregunta": "¿Qué lugares de Medellín se pueden visitar usando el metro?",
+    "ground_truth": "Al Parque Arví se llega en metro hasta la estación Acevedo y luego en cable aéreo. A la Comuna 13 se llega con la estación San Javier del Metro de Medellín, que queda en la parte baja de la comuna."
+  },
+  {
+    "id": "E24", "tipo": "varios_documentos", "idioma": "es", "docs": ["parque-nacional-natural-utr-a", "isla-gorgona"],
+    "pregunta": "¿Qué destinos del Pacífico colombiano sirven para ver ballenas jorobadas?",
+    "ground_truth": "En el Parque Nacional Natural Utría las ballenas jorobadas llegan entre julio y octubre para aparearse y criar. La isla Gorgona también es un buen lugar para avistarlas, durante una temporada que va de mediados a finales del año."
+  }
+]

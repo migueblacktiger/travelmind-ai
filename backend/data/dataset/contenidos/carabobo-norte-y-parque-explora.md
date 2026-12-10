@@ -1,0 +1,11 @@
+resumen: Zona parcialmente peatonal del norte de Medellín con Jardín Botánico, Parque Explora, Planetario y Parque Norte: ciencia y naturaleza en un día.
+---
+Al norte de la calle Carabobo, en el centro de Medellín, se concentra una de las zonas más agradables de la ciudad para pasar un día en familia aprendiendo y paseando. Es un sector parcialmente peatonalizado que reúne cuatro propuestas muy distintas, a pocos minutos a pie entre sí, y funciona bien como alternativa a los planes de montaña cuando el clima de la ciudad pide un plan bajo techo o de ritmo tranquilo.
+
+El Jardín Botánico Joaquín Antonio Uribe es un museo vivo con una gran diversidad de especies de plantas, un mariposario y un herbario donde se conserva material científico. Sus senderos arbolados permiten descansar del ruido urbano, y es un buen sitio para entender la riqueza vegetal de los Andes colombianos antes de salir a recorrer otras regiones. Muchas personas lo visitan solo para caminar, leer o hacer fotografía de flores y aves.
+
+Justo al lado está el Parque Explora, un museo de divulgación científica con más de trescientas experiencias para jugar, observar, escuchar e interactuar, repartidas en salas, galerías y un gran acuario. Muy cerca se encuentra el Planetario Jesús Emilio Ramírez, que presenta espectáculos inmersivos en un domo digital, y el Parque Norte, el principal parque de diversiones de la ciudad, con atracciones mecánicas y un lago en el que se puede pasear en bote.
+
+La ubicación es una de sus ventajas: en medio de la zona queda la estación Universidad del Metro de Medellín, de modo que se llega fácilmente en transporte público desde casi cualquier barrio. Para moverse por todo el sistema integrado de la ciudad se necesita la tarjeta Cívica, y las tarifas y los requisitos conviene consultarlos en los canales oficiales del Metro porque cambian con frecuencia.
+
+Para aprovechar la jornada, lo mejor es decidir de antemano qué visitar con calma, porque los museos requieren tiempo, y dejar el parque de diversiones para el final o para otro día. Los horarios, las entradas y los espectáculos del planetario varían según la temporada, por lo que es prudente revisar la programación antes de ir. Medellín tiene lluvias en tardes de muchos meses del año, así que un paraguas ligero no sobra.

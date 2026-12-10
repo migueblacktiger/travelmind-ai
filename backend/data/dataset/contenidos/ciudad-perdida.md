@@ -1,0 +1,11 @@
+resumen: Sitio arqueológico tayrona de la Sierra Nevada de Santa Marta, del siglo VIII, al que solo se llega a pie en travesías de varios días con comunidades locales.
+---
+Ciudad Perdida, llamada Teyuna por los pueblos indígenas de la Sierra Nevada de Santa Marta, es uno de los principales sitios arqueológicos de Colombia. Fue construida alrededor del siglo octavo y fue el centro de la civilización tayrona, con terrazas de piedra, caminos empedrados, plazas circulares y escaleras que suben por la ladera de la montaña. Es anterior en varios siglos a Machu Picchu, y su redescubrimiento a comienzos de los años setenta marcó la arqueología del país.
+
+La Sierra Nevada es un territorio donde está muy marcada la presencia de las comunidades indígenas kogui, arhuaca, wiwa y kankuama, que consideran la montaña el corazón del mundo y a Ciudad Perdida un lugar sagrado. De allí han salido investigadores y conservacionistas, como el primer arqueólogo indígena del país y biólogos que protegen especies amenazadas como las ranas arlequín de la Sierra. La Sierra Nevada fue declarada reserva de la biosfera por la Unesco en 1979.
+
+Al sitio solo se accede a pie, por un camino que atraviesa bosque seco tropical y bosque húmedo y cruza varias veces el río Buritaca. Las caminatas suelen durar entre cuatro y seis días, entre ida y vuelta, con noches en campamentos y comida preparada por las comunidades de la zona. Hay que subir cerca de mil doscientos escalones de piedra para llegar a las terrazas principales, un esfuerzo que se hace con calma y con paradas frecuentes.
+
+Los tours los operan, en su mayor parte, comunidades locales, y es obligatorio ir con guías autorizados que cuentan la historia del lugar y explican las normas de respeto. Se sale desde Santa Marta, con un traslado de unas horas hasta el punto donde empieza la caminata, y el regreso se hace por el mismo camino. Conviene reservar con anticipación, porque los cupos son limitados.
+
+El calor, la humedad y las lluvias son intensos, de modo que se recomienda llevar ropa de secado rápido, calzado resistente y repelente, y estar en buena condición física. Es importante no tocar las piedras ni llevarse objetos, respetar las indicaciones de los guías y de los mamos indígenas, y preguntar antes de tomar fotos de las personas. Visitar con respeto es la mejor forma de proteger este lugar.

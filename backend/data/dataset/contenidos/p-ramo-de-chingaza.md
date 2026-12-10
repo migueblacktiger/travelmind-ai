@@ -1,0 +1,11 @@
+resumen: Parque nacional de 76.600 hectáreas al oriente de Bogotá, fuente principal de agua de la capital, con oso andino, venados y lagunas sagradas muiscas.
+---
+El Parque Nacional Natural Chingaza se extiende por unas setenta y seis mil seiscientas hectáreas e influye sobre siete municipios de Cundinamarca y cuatro del Meta. Es uno de los ecosistemas más importantes alrededor de Bogotá y, sobre todo, la principal fuente de agua de la capital del país: las lagunas, turberas y frailejones del páramo almacenan la humedad que alimenta embalses y quebradas. Caminar por allí ayuda a entender de dónde viene el agua que se bebe en la ciudad.
+
+Aunque el parque cuenta con seis senderos ecoturísticos, en la guía de referencia solo tres están habilitados para los visitantes: Suasie, Laguna de Chingaza y Lagunas de Siecha. Este último es de los más concurridos, por la importancia que estos cuerpos de agua tienen para la comunidad muisca. Cada sendero tiene su propia dificultad, y las condiciones de acceso han cambiado en distintas épocas, de modo que lo mejor es confirmar cuáles siguen abiertos.
+
+El páramo es hogar de numerosas especies, entre las cuales las más reconocidas son los venados y el oso andino, el único oso de Sudamérica. Verlo requiere paciencia y un poco de suerte, porque es un animal tímido que evita a las personas. Más fácil es observar frailejones, aves de alta montaña, musgos, orquídeas pequeñas y lagunas de color oscuro rodeadas de roca y neblina.
+
+Para ingresar es obligatorio contar con la compañía de un guía certificado por Parques Nacionales y asistir a la inducción para visitantes. Al parque se llega desde La Calera, por el puesto de atención Piedras Gordas; desde Fómeque, por el puesto La Paila–Laguna de Chingaza, y desde Guasca, por el puesto de Siecha. Existen operadores turísticos habilitados que gestionan las reservas y el transporte.
+
+La altitud supera los tres mil metros, así que el frío, el viento y la lluvia son frecuentes, incluso cuando la mañana empieza despejada. Hay que llevar capas térmicas, impermeable, guantes, gorro, botas y suficiente agua. No se debe salir de los senderos ni arrancar plantas, porque el suelo de turba tarda siglos en recuperarse. Respetar estas reglas protege el agua de millones de personas.

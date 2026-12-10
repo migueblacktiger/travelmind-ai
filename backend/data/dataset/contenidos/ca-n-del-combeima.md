@@ -1,0 +1,11 @@
+resumen: Cañón del Combeima, valle andino al noroccidente de Ibagué: río de montaña, cascadas, fincas cafeteras, bosque de niebla y camino al Nevado del Tolima.
+---
+Al occidente de Ibagué, capital del Tolima, el río Combeima baja desde las faldas del Nevado del Tolima por un cañón estrecho que reúne bosques de niebla, cascadas, fincas y veredas pequeñas. Es una de las salidas naturales más cercanas a la ciudad, tanto para quienes buscan un día de paseo como para quienes lo toman como puerta de entrada al Parque Nacional Natural Los Nevados. La vía asciende acompañando el cauce y deja ver cómo el paisaje se enfría y se llena de verde.
+
+A lo largo del cañón se encuentran varios poblados, entre ellos Villarestrepo, Pastales y Juntas, cada uno con su carácter. Hay restaurantes de carretera donde se sirven trucha, tamal tolimense, lechona y otros platos típicos, y también balnearios sobre el río, donde las familias de Ibagué se bañan los fines de semana. Algunas fincas ofrecen alojamiento rural, caminatas, senderos de aves y visitas a cultivos de café, y en la parte alta hay miradores con vista del valle.
+
+La biodiversidad es notable porque en pocos kilómetros se pasa del bosque andino bajo a un bosque de niebla donde abundan los helechos, las orquídeas y las bromelias. Quienes caminan con atención pueden ver tangaras, carpinteros, colibríes y, con suerte, algún mamífero pequeño. Para aprender a distinguirlos conviene hacer el recorrido con un guía local, ya que muchos operadores de la zona combinan observación de aves con historia campesina.
+
+Ibagué es conocida como la capital musical de Colombia, de modo que un viaje al cañón suele combinarse con una noche en la ciudad, donde hay conservatorio, festivales y vida nocturna. Desde el casco urbano el trayecto en carro hasta el cañón toma menos de una hora.
+
+El río puede crecer con rapidez cuando llueve en las partes altas, así que no se aconseja bañarse en tramos desconocidos ni cruzar corrientes crecidas. En las veredas hay que llevar efectivo, porque los cajeros son escasos, y es buena idea cargar calzado antideslizante, repelente y una capa impermeable. Se recomienda ir con tiempo para las paradas, porque la carretera es sinuosa y estrecha, y la comida de las fondas merece sentarse sin prisa.

@@ -1,0 +1,11 @@
+resumen: Providencia y Santa Catalina, islas raizales del Caribe: mar de siete colores, arrecife de barrera, cultura isleña, cayos y recuperación tras el huracán Iota.
+---
+En pleno mar Caribe, a más de setecientos kilómetros de la costa colombiana y mucho más cerca de Nicaragua, Providencia y Santa Catalina forman un pequeño territorio insular de montañas verdes, playas tranquilas y aguas de muchos tonos. Hacen parte de la Reserva de Biosfera Seaflower, reconocida por la UNESCO, y su arrecife de coral es uno de los más extensos del hemisferio occidental. Quienes llegan describen el color del mar como una gama que va del verde claro al azul profundo.
+
+Las dos islas se comunican por un pequeño puente peatonal conocido como Puente de los Enamorados. En Santa Catalina se visita Cabeza de Morgan, una formación rocosa asociada con leyendas del pirata Henry Morgan, y se puede caminar hacia fuertes viejos que recuerdan la época en que el Caribe era un escenario de disputas entre potencias. En Providencia, la vía circunvala la isla por pueblos como Aguadulce y Suroeste, y deja ver playas, bahías y casas de madera pintadas de colores.
+
+Los habitantes son en su mayoría raizales, un pueblo afrodescendiente de tradición anglo-caribeña que habla creole, inglés y español. Su cultura se aprecia en la música, en la cocina y en las iglesias bautistas, y el turismo se hace de forma moderada, con alojamientos pequeños y guías locales. Los platos típicos incluyen el rondón, un guiso de pescado y caracol con yuca, plátano y leche de coco, y el cangrejo negro, cuya migración anual a la costa se protege con cierres de carretera.
+
+La actividad principal es el mar. Hay snorkel y buceo en arrecifes de coral, paseos en lancha hasta cayos como Cayo Cangrejo, caminatas hacia el pico de la isla, que ofrece una vista completa del arrecife, y salidas de pesca. Para llegar se vuela desde San Andrés en un trayecto corto, o se toma una embarcación.
+
+En noviembre de 2020 el huracán Iota golpeó la isla con enorme fuerza y destruyó casi toda su infraestructura. Desde entonces ha habido una reconstrucción gradual, y cuando se planea un viaje es importante confirmar qué servicios funcionan. Se aconseja llevar efectivo, repelente y protector solar, y respetar el ritmo tranquilo de la isla.

@@ -1,0 +1,11 @@
+resumen: Pueblo de calles empedradas y casas blancas a hora y media de Bogotá, junto a la laguna sagrada muisca ligada a la leyenda de El Dorado.
+---
+Guatavita muestra de manera muy clara el sincretismo histórico de Colombia. Por un lado está su casco urbano, con calles empedradas enmarcadas por arcos, casonas pintadas de blanco y tejas de color terracota; por el otro, una laguna que fue epicentro religioso de la comunidad muisca que dominaba estas tierras antes de la Colonia y que dio origen a la leyenda de El Dorado. El pueblo actual, además, es relativamente nuevo: se reconstruyó cuando el antiguo se inundó con el embalse de Tominé.
+
+La Laguna de Guatavita es un cuerpo de agua circular en una depresión de montaña, rodeado de bosque de niebla y vegetación de páramo. Según la tradición, el nuevo cacique se cubría de oro en polvo y se sumergía en sus aguas durante una ceremonia, mientras la comunidad arrojaba ofrendas de oro y esmeraldas. Esa imagen alimentó durante siglos la búsqueda de tesoros. El ingreso a la laguna se encuentra a unos veinte minutos en carro del pueblo, y la visita suele hacerse con guía en grupos reducidos, de modo que conviene confirmar condiciones y cupos antes de ir.
+
+El turismo de la región ha crecido por la oferta de alojamientos como hoteles y glampings, y por planes de naturaleza como cabalgatas y deportes náuticos alrededor del embalse de Tominé. Si hay tiempo, también se pueden visitar museos locales, entre ellos el Museo Muisca y el Museo del Café, que explican la historia y la cultura de los antiguos habitantes y de los cultivos de la zona.
+
+Guatavita se encuentra a hora y media de Bogotá saliendo por la Autopista Norte hacia Tunja. Quienes no tienen carro pueden tomar un bus que lleva directamente hasta el pueblo desde el Portal Norte de TransMilenio, y desde allí contratar un taxi o transporte para llegar a la entrada de la laguna.
+
+El clima es frío y cambia con rapidez, de modo que se recomienda llevar abrigo, impermeable y calzado para caminar. Los fines de semana el pueblo se llena de visitantes de Bogotá, por lo que quien busca calma debe ir entre semana. Comprar artesanías y comer en el pueblo apoya a la economía local, que depende en buena medida de este turismo.

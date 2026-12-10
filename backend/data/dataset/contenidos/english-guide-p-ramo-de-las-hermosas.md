@@ -1,0 +1,11 @@
+resumen: Páramo de Las Hermosas, a glacial-lake moorland of the Central Cordillera between Tolima and Valle del Cauca, accessed from Chaparral, for experienced trekkers.
+---
+Las Hermosas is a vast area of páramo in the Central Cordillera of the Andes, straddling the departments of Tolima and Valle del Cauca. Over a hundred thousand hectares are protected as a national natural park, where glaciers once shaped the valleys and left hundreds of lakes and lagoons scattered across the high terrain. Many of them lie above three thousand five hundred metres, surrounded by rock, wetlands and wind-swept grass.
+
+The park is the source of several important rivers, including tributaries of the Magdalena and the Cauca, which makes it a key water reserve for farmland and towns downstream. Its ecosystems range from Andean forest at lower altitudes to open páramo, and finally to bare rocky ground near the peaks. Visitors can see frailejones, cushion plants and dwarf forests of polylepis, and with luck spot spectacled bears, mountain tapirs, deer and condors that glide on the thermals above the valleys.
+
+Most expeditions start from the town of Chaparral, in southern Tolima, which is also known for its folk music festival and for its warm hospitality. From there, local guides organise multi-day treks on horseback or on foot to lagoons, passes and old campesino trails. This is not a casual outing: the routes are long, remote and without services, and the weather can turn from clear skies to freezing rain in minutes. Experienced walkers with good fitness, waterproof gear and adequate maps will enjoy it most, while others can choose shorter excursions to lower viewpoints.
+
+Before travelling, it is important to ask the park authorities about access conditions, because security, weather and trail damage can affect the route. Always register your plans, travel with a guide who knows the area and carry a satellite communicator if possible, since mobile coverage is almost non-existent.
+
+Pack a warm sleeping bag, a tent that resists wind, a stove, high-calorie food and a spare set of dry clothes. Leave no trace, camp only where it is allowed and avoid stepping on wetlands, which store carbon and water and recover very slowly from damage. The reward for this effort is solitude and some of the most dramatic high-mountain scenery in the country.

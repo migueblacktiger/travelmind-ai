@@ -1,0 +1,11 @@
+resumen: San Cipriano, reserva en la selva húmeda del Pacífico vallecaucano: río cristalino para tubing, tren de brujitas sobre rieles y cultura afrocolombiana.
+---
+A pocos kilómetros de la carretera que baja de Cali hacia Buenaventura, la selva del Pacífico se cierra sobre un río de agua transparente y fría. San Cipriano es una comunidad afrocolombiana asentada dentro de una reserva natural en la que las lluvias son casi diarias y la vegetación crece sin descanso. Su fama se debe a un medio de transporte inusual: las brujitas, plataformas de madera que se desplazan sobre los rieles de una antigua línea de ferrocarril, impulsadas por motos adaptadas.
+
+Hacer el recorrido en brujita es parte de la experiencia. Durante unos veinte minutos se cruzan puentes, túneles de vegetación y tramos de selva, mientras el conductor, que conoce cada curva, adelanta o cede el paso a otras plataformas sin necesidad de semáforos. Al llegar se encuentra un pueblo pequeño de casas de madera, tiendas, comedores y hospedajes familiares.
+
+El río es el gran atractivo. Se desciende en neumáticos de tubing por tramos tranquilos o se nada en pozas de agua clara rodeadas de rocas y árboles enormes. También hay caminatas por senderos cortos que muestran la diversidad de plantas, aves e insectos de uno de los lugares más lluviosos del planeta. Quienes buscan algo diferente pueden visitar con guías locales una cueva cercana o participar en actividades gastronómicas con cocineras de la comunidad, que preparan pescado, arroz con coco y platos de plátano.
+
+El turismo de San Cipriano se maneja de forma comunitaria, y por eso conviene hospedarse en la zona y comprar los servicios directamente a la gente local. Así los ingresos se quedan en el territorio, y se respeta el trabajo de quienes organizan el cuidado del río. También se piden prácticas básicas: no dejar residuos, no usar jabones en el agua y moderar el volumen de la música.
+
+Lo mejor es llevar ropa liviana que seque rápido, una muda adicional y una bolsa sellada para el celular. La lluvia puede subir el caudal en pocas horas, de modo que las actividades acuáticas se aplazan si los guías lo indican. Las rutas de acceso pueden tener cambios por seguridad o mantenimiento, así que antes de salir se debe confirmar la información actual con el operador o con la comunidad.

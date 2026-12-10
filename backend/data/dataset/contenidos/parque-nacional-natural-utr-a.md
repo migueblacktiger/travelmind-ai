@@ -1,0 +1,11 @@
+resumen: Parque Nacional Natural Utría, en el Pacífico chocoano entre Bahía Solano y Nuquí: ensenada de aguas calmas, manglares, arrecifes, ballenas jorobadas y cultura emberá.
+---
+Entre Bahía Solano y Nuquí, en la costa norte del Pacífico colombiano, la selva desciende hasta el mar y forma una de las ensenadas mejor protegidas del litoral. El Parque Nacional Natural Utría, declarado a finales de los años ochenta, abarca bosque húmedo tropical, manglares, playas y formaciones coralinas. En esta región, una de las más lluviosas de la Tierra, la humedad casi permanente ha dado lugar a una diversidad biológica que atrae a científicos y observadores de naturaleza de todo el mundo.
+
+El corazón del parque es la ensenada de Utría, una bahía casi cerrada que se comunica con el mar abierto por una boca estrecha. Dentro, el agua es tranquila, ideal para recorridos en bote y kayak guiados, y en sus orillas crecen manglares que sirven de guardería a peces, moluscos y crustáceos. Un sendero de madera permite caminar por el borde de la selva, y desde allí se pueden escuchar monos, aves y anfibios, sobre todo en las horas cercanas al amanecer y al atardecer.
+
+Entre julio y octubre, las ballenas jorobadas llegan al Pacífico colombiano para aparearse y criar, y desde la costa del parque se organizan salidas de observación con operadores locales. Otras especies que pueden verse a lo largo del año son las tortugas marinas, los delfines, las rayas y numerosos peces de arrecife. Las comunidades emberá y afrodescendientes que viven en los alrededores participan en la gestión del parque y ofrecen alojamiento, comidas y recorridos culturales.
+
+Se llega en lancha desde Bahía Solano o desde Nuquí, a los que se arriba en avión desde Medellín o Quibdó. El mar puede estar agitado, por lo cual las salidas dependen del estado del tiempo y de las mareas, y conviene dejar margen en el itinerario para posibles aplazamientos.
+
+Conviene llevar impermeable de buena calidad, repelente, linterna, ropa que seque rápido y calzado que pueda mojarse. El parque cuenta con un centro de visitantes y con normas claras de conducta: no extraer plantas ni animales, no usar drones sin permiso y mantener la distancia indicada con las ballenas, para que la visita sea compatible con la protección del ecosistema.

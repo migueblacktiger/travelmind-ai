@@ -1,0 +1,11 @@
+resumen: Recorrido por Cali: el Bulevar del Río con el Gato de Tejada y la Ermita, y el barrio colonial de San Antonio, mirador, cafés y galerías.
+---
+Caminar por el Bulevar del Río es una buena forma de conocer la historia de Cali, la capital del Valle del Cauca. El recorrido va desde el Gato de Tejada, una figura sonriente de bronce de tres metros y medio de altura esculpida por el pintor pereirano Hernando Tejada, hasta la Ermita, un templo gótico gris de unos ochenta años. Se puede hacer a pie o en bicicleta, y en el camino hay puentes, parques y monumentos que cuentan cómo ha crecido la ciudad.
+
+En ese paseo se pasa por el Puente Ortiz, monumento nacional y el primero que se construyó sobre el río Cali, y por el teatro Jorge Isaacs, junto a la estatua de este escritor vallecaucano, en el Parque de los Poetas, donde también se recuerda a otros autores del departamento. En el otro costado del río, junto al Gato de Tejada, hay otras quince esculturas de gatos elaboradas por distintos artistas en un concurso organizado por la ciudad.
+
+El barrio San Antonio es la zona colonial de Cali, y recuerda a otros lugares como Getsemaní, en Cartagena, o Santa Fe de Antioquia. Allí se encuentran expresiones artísticas, culturales y sobre todo gastronómicas, en pequeños restaurantes, cafés, bares, tiendas de artesanías y galerías de arte. Su nombre viene de la capilla de San Antonio, construida en 1746 en la cumbre de la colina, la iglesia más antigua de la ciudad, dedicada al santo de los novios.
+
+El parque donde se encuentra la capilla es también un mirador desde el cual se divisa toda la ciudad, especialmente al atardecer, cuando el cielo cambia de color. Entre los lugares conocidos del barrio está el Café Macondo, inspirado en la obra de Gabriel García Márquez, con música de jazz y bossa nova.
+
+Para llegar a Cali por aire se utiliza el Aeropuerto Internacional Alfonso Bonilla Aragón, en Palmira, a unos quince kilómetros, y desde allí se toma un bus o un taxi. Por carretera, Cali está a unas ocho horas de Bogotá. Dentro de la ciudad, el sistema de transporte masivo y los taxis conectan el centro con San Antonio. El clima es cálido, así que conviene llevar ropa liviana, y de noche hay que moverse con precaución.

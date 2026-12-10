@@ -1,0 +1,19 @@
+# Secretos y entorno
+.env
+.env.*
+!.env.example
+
+# Dependencias y artefactos
+node_modules/
+.venv-eval/
+__pycache__/
+
+# Datos generados localmente (no se versionan)
+data/mongo/
+data/models-cache/
+eval/resultados/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

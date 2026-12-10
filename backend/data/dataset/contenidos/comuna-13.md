@@ -1,0 +1,11 @@
+resumen: Barrio del occidente de Medellín convertido en referente de transformación social, con grafitis que narran su historia, escaleras eléctricas y miradores.
+---
+La Comuna 13, en el occidente de Medellín, es hoy uno de los destinos culturales más visitados de la ciudad. Durante finales de los años noventa y comienzos de los dos mil fue escenario de una violencia muy dura, y en las últimas décadas sus habitantes han hecho de la memoria, el arte y el trabajo comunitario una herramienta de cambio. Se la considera un referente de transformación social en América Latina.
+
+El recorrido más conocido se hace a pie por las laderas del barrio. Allí se encuentra una galería al aire libre de grafitis que cuenta la historia del conflicto que atravesó la comuna, con murales que cambian con el tiempo y que mezclan recuerdo, denuncia y esperanza. Otra parada emblemática son las escaleras eléctricas construidas en 2010 como solución de movilidad para los habitantes del sector de Las Independencias, que ahorran el esfuerzo de subir por una pendiente muy pronunciada.
+
+Desde varios miradores se divisa la ciudad extendida por el valle, y en el camino los visitantes encuentran música en vivo, presentaciones de baile y hip hop y vendedores de paletas de mango biche, una receta muy popular en la zona. Muchos de los guías son jóvenes del propio barrio que hacen parte de colectivos artísticos y que explican sin adornos lo que vivió su comunidad.
+
+Para llegar, la estación San Javier del Metro de Medellín queda en la parte baja de la comuna. Allí suelen ofrecer sus servicios guías y artistas locales que acompañan a los visitantes por el recorrido, y también existen operadores que organizan tours con transporte. Conviene acordar de antemano qué incluye el servicio y cuánto dura, y preferir siempre a guías que pertenezcan al barrio.
+
+Se trata de un lugar donde la gente vive y trabaja todos los días, por lo que se pide respeto: no fotografiar a las personas sin permiso, no tratar el sufrimiento pasado como un espectáculo y consumir en negocios del sector para que el turismo deje beneficios en la comunidad. Se recomienda ir en horas de luz, con calzado cómodo, y evitar recorridos por cuenta propia por zonas no incluidas en la ruta turística.

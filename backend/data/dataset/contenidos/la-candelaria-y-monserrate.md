@@ -1,0 +1,11 @@
+resumen: Centro histórico de Bogotá fundado en 1538, con museos, plazas, iglesias coloniales y el santuario de Monserrate sobre el cerro.
+---
+La Candelaria es el barrio donde nació Bogotá. En 1538 Gonzalo Jiménez de Quesada fundó la ciudad en este sector, y la tradición cuenta que comenzó con doce casas alrededor de una iglesia, en el lugar conocido como el Chorro de Quevedo. Por eso toda el área es ideal para apreciar el trazado y las viviendas coloniales y republicanas, con calles estrechas, balcones de madera y patios interiores que hoy albergan cafés, hostales y centros culturales.
+
+La oferta de museos y espacios culturales es muy amplia. Cerca de la Plaza de Bolívar están la Catedral Primada, el Museo de Arte Miguel Urrutia y el Teatro Colón, mientras que en las calles aledañas se encuentran el Museo Botero, la Biblioteca Luis Ángel Arango y el Centro Cultural Gabriel García Márquez. Se puede recorrer buena parte del barrio a pie en una jornada, con pausas para tomar chocolate caliente, como se acostumbra en el altiplano.
+
+Sobre el costado oriental de la ciudad se levanta el cerro de Monserrate, coronado por la Basílica Santuario de Monserrate, a más de tres mil metros sobre el nivel del mar. Es uno de los lugares de peregrinación más importantes del país, y también un mirador desde el que se ve la ciudad extendida por la sabana. Hay varias formas de subir: un sendero peatonal, un funicular y un teleférico, cada uno con horarios y condiciones propias que conviene verificar.
+
+El centro es fácil de alcanzar en transporte público. Las estaciones de TransMilenio más cercanas son Avenida Jiménez, Las Aguas y Universidades, y desde allí se camina pocos minutos hasta las calles principales. Por la seguridad del barrio, lo prudente es moverse de día, llevar solo lo necesario y evitar exhibir objetos de valor.
+
+Bogotá está a unos dos mil seiscientos metros de altitud, así que el aire es fresco y el esfuerzo se siente más. Quienes llegan de zonas bajas deben subir con calma, tomar agua y llevar abrigo, porque la temperatura cambia con rapidez entre el sol y la lluvia. Los museos suelen cerrar uno o dos días por semana, por lo que conviene revisar los horarios antes de armar el itinerario.

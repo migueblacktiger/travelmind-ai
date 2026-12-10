@@ -1,0 +1,11 @@
+resumen: Barranquilla, puerta de oro de Colombia: Gran Malecón del Río, Carnaval declarado patrimonio, museos, arquitectura republicana y cocina costeña de butifarra y arepa de huevo.
+---
+Barranquilla se encuentra donde el río Magdalena casi toca el mar Caribe, y esa posición la convirtió desde el siglo diecinueve en el gran puerto fluvial del país. Por sus muelles entraron inmigrantes, comerciantes e ideas, y de allí surgió una ciudad abierta, bulliciosa y orgullosa de su identidad. Hoy es la cuarta ciudad más poblada de Colombia y una de las más dinámicas del Caribe.
+
+Uno de sus espacios más visitados es el Gran Malecón del Río, un paseo peatonal de varios kilómetros construido a orillas del Magdalena. Allí se camina, se anda en bicicleta y se ve atardecer sobre el agua, con zonas de restaurantes, plazoletas, juegos infantiles y escenarios para conciertos. Es un lugar útil para entender cómo la ciudad volvió a mirar a su río, y el ambiente es especialmente animado al caer la tarde.
+
+La mayor fiesta de la ciudad es el Carnaval de Barranquilla, que se celebra en los días previos a la Cuaresma con desfiles, comparsas, danzas de cumbia y garabato y disfraces como el congo o el Marimondas. La UNESCO lo declaró obra maestra del patrimonio oral e inmaterial de la humanidad, y miles de personas trabajan durante todo el año para prepararlo. Quien no pueda viajar en fechas de carnaval puede visitar la Casa del Carnaval, donde se exhiben trajes y se explica la tradición.
+
+Además hay museos, como el Museo del Caribe, que recorre la historia y la cultura de la región; barrios con arquitectura republicana y art déco, como El Prado; y escenarios deportivos famosos por las hazañas de la selección en el estadio Metropolitano. A poca distancia está Bocas de Ceniza, donde el río desemboca en el mar, y también Puerto Colombia, con su histórico muelle.
+
+En la mesa la ciudad se presenta con butifarra, arepa de huevo, bollo limpio, enyucado y jugos de frutas tropicales. Al ser una ciudad calurosa y húmeda, se recomienda ropa fresca, hidratación constante y planear las caminatas en horas tempranas o al final del día. El transporte público se completa con taxis y aplicaciones, y como en cualquier ciudad grande conviene estar atento a las pertenencias.

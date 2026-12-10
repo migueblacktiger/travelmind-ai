@@ -1,0 +1,11 @@
+resumen: Suesca's sandstone cliffs, an hour from Bogotá: Colombia's best-known rock climbing area with hundreds of routes for all levels, plus rappelling, hiking and camping.
+---
+About an hour north of Bogotá, near the town of Suesca in Cundinamarca, a long line of sandstone cliffs rises above the Bogotá river valley. The wall stretches for several kilometres and reaches around a hundred metres in places, and it has become the best-known climbing area in the country. Climbers from Colombia and abroad come to try its several hundred established routes, which cover almost every difficulty level and include both sport and traditional climbing styles.
+
+The rock is solid and textured, with cracks, edges and slabs that suit different techniques. Beginners can find short, well-protected routes where instructors teach the basics of ropes, harnesses and knots, while experienced climbers look for multi-pitch lines and harder challenges. Besides climbing, the cliffs are used for rappelling and for slackline, and the area includes caves and rock tunnels that can be explored with a guide. Many people simply walk along the base of the wall, enjoying the views of farms and the river meandering far below.
+
+Suesca is organised around outdoor tourism. Small campsites, hostels and cabins sit near the cliffs, and local guides run courses and group outings. Weekends are busy, so booking in advance or visiting on a weekday is a good idea. The village itself has a pleasant square, bakeries and restaurants serving typical highland food such as hearty soups, grilled meats and potatoes, which are welcome after a day outside. Close by there is also a lagoon where visitors can walk, paddle or enjoy a quiet picnic.
+
+Before climbing, it is essential to check the condition of the equipment and to go with certified instructors if you are a newcomer. Do not use fixed protection without verifying it, and respect the closures that protect nesting birds or fragile vegetation. The weather in the high plains can change fast, and wet rock becomes slippery, so keep an eye on the clouds.
+
+Pack climbing shoes, a helmet, water, sunscreen and a warm layer for the evening, when temperatures fall quickly. If you are not a climber, a good pair of hiking shoes is enough to explore the trails. Leave no trash and avoid loud music, so the place remains welcoming for everybody.

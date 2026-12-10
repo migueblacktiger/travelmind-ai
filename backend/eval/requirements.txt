@@ -1,0 +1,10 @@
+# Fase 10 (RAGAS). Python 3.10+. Instalar en un venv:  python -m venv .venv-eval && pip install -r eval/requirements.txt
+# El script usa la API de ragas 0.2/0.3 (EvaluationDataset + SingleTurnSample). Verifica la versión instalada con `pip show ragas`.
+ragas>=0.2,<0.4
+langchain-openai
+langchain-huggingface
+sentence-transformers
+pymongo
+python-dotenv
+requests
+pandas

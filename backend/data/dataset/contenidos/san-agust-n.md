@@ -1,0 +1,11 @@
+resumen: Capital arqueológica de Colombia, en el Huila, con cientos de esculturas monolíticas en el Parque Arqueológico y sitios como Alto de los Ídolos y Alto de las Piedras.
+---
+San Agustín, en el sur del Huila, es conocido como la capital arqueológica de Colombia. Su Parque Arqueológico fue inscrito por la Unesco como patrimonio de la humanidad en 1995, y junto con los sitios del Alto de los Ídolos y el Alto de las Piedras forma uno de los conjuntos de arte funerario más importantes de América. Se le considera una de las necrópolis de mayor extensión del mundo, con tumbas, terrazas y centenares de esculturas.
+
+La cultura que dejó estas huellas ocupó la región durante más de dos milenios, y su momento de mayor desarrollo escultórico se ubica entre los siglos primero y octavo de nuestra era. Las estatuas de piedra volcánica representan figuras humanas, animales y seres híbridos con colmillos, y se encuentran junto a las tumbas que protegían, a veces cubiertas por grandes losas. Los especialistas aún debaten su significado, y esa incertidumbre hace parte de su atractivo.
+
+El municipio está rodeado de otros sitios ceremoniales, donde se pueden ver esculturas monolíticas, objetos de barro, collares y máscaras en los museos locales. Además de la arqueología, la zona ofrece paisajes de montaña, cultivos de café y uno de los lugares más sorprendentes del río Magdalena: el estrecho donde el río más importante del país se reduce a un cauce muy angosto entre rocas. Muchos viajeros recorren los sitios a pie, a caballo o en jeep.
+
+Para llegar, se puede volar hasta Pitalito y desde allí tomar transporte terrestre hasta el casco urbano de San Agustín, un trayecto relativamente corto. Quienes viajan por carretera desde Neiva suelen invertir unas cinco horas, en una vía de montaña con curvas. El Parque Arqueológico se encuentra a unos dos kilómetros del pueblo y se puede alcanzar caminando.
+
+Conviene dedicar al menos dos días completos a la zona y contratar guías locales, porque el significado de las esculturas se aprecia mejor con alguien que explique su contexto. El clima es templado y lluvioso, de modo que se recomienda impermeable y calzado cómodo. Está prohibido tocar o escalar las estatuas, y las normas de conservación se aplican con rigor en todos los sitios.

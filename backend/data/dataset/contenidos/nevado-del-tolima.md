@@ -1,0 +1,11 @@
+resumen: Nevado del Tolima, volcán de más de 5.200 metros en el Parque Los Nevados: ascenso de alta montaña con guía, lagunas, páramo y vistas sobre Ibagué.
+---
+El Nevado del Tolima es un volcán de forma casi perfecta que supera los cinco mil doscientos metros y que domina el horizonte al norte del departamento del mismo nombre. Forma parte del Parque Nacional Natural Los Nevados, junto con el Ruiz, el Santa Isabel y otros picos de la cordillera Central, y para muchos andinistas es una de las primeras cumbres con glaciar que se intentan en Colombia. Aunque su cima helada ha retrocedido con el cambio climático, sigue siendo un reto serio.
+
+Quien llega a Ibagué suele tomar la ruta que remonta el cañón del Combeima hasta la zona de Juntas y de allí continúa por trochas y caminos hacia el páramo. Antes de la alta montaña se atraviesan bosques andinos, fincas de montaña y áreas de frailejones y pajonales, con arroyos fríos que bajan del deshielo. En el camino hay refugios y zonas de acampada, y cerca del pie del volcán aparecen pequeñas lagunas de color oscuro, entre ellas la laguna del Encanto, rodeadas de roca volcánica.
+
+El ascenso a la cumbre no es una caminata cualquiera. Requiere crampones, piolet, cuerda, casco y experiencia en terreno glaciar, además de una aclimatación progresiva para evitar el mal de altura. Se recomienda ir únicamente con guías certificados y operadores que cuenten con los permisos del parque, ya que el clima cambia rápido y las grietas del hielo no siempre son visibles. Para quien no busca la cumbre, existen caminatas más cortas hasta miradores y lagunas que permiten disfrutar del páramo sin exponerse al riesgo glaciar.
+
+La mejor época para la montaña suele coincidir con los periodos más secos del año, aunque en estas alturas no hay garantía de buen tiempo y puede nevar o granizar incluso en días soleados. Lo prudente es salir con la previsión de varios días y flexibilidad para devolverse si las condiciones no acompañan.
+
+Además del equipo técnico, hace falta ropa por capas, gafas con filtro, protector solar de alta protección y suficiente comida energética. Dentro del parque se aplican reglas de conservación: no se deja basura, no se recoge flora y se respetan los senderos marcados, porque el páramo se recupera muy despacio.

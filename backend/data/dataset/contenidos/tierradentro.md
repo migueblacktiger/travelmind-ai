@@ -1,0 +1,11 @@
+resumen: Parque arqueológico del Cauca, patrimonio de la Unesco desde 1995, con tumbas subterráneas pintadas, estatuas y dos museos sobre los pueblos que lo habitaron.
+---
+El Parque Arqueológico Nacional de Tierradentro, en el departamento del Cauca, es patrimonio de la humanidad de la Unesco desde 1995. Conserva los vestigios de sociedades agrícolas que habitaron estas montañas entre los siglos sexto y décimo, y su rasgo más singular son los hipogeos, tumbas subterráneas excavadas en la roca a las que se desciende por escaleras talladas. Sus paredes y techos están decorados con motivos geométricos en rojo y negro que todavía se conservan.
+
+Aunque hay un área extensa con hipogeos y estatuas, tres sitios arqueológicos destacan sobre los demás: el Alto del Aguacate, el Alto de San Andrés y el Alto del Duende. Están conectados por senderos de montaña que se pueden recorrer a pie, y el paisaje de cañones y laderas verdes hace del trayecto una experiencia agradable. Cada sitio tiene su propio carácter, y conviene dedicar al menos un día completo.
+
+Además del museo arqueológico, que expone los objetos de los pueblos que habitaron la zona entre los siglos quinto y décimo, el parque cuenta con un museo etnográfico que narra las historias de los paeces o nasas, el pueblo indígena que vive hoy en la región. Ese segundo museo ayuda a ver que el territorio no es solo un sitio arqueológico, sino un lugar con comunidades vivas, con su lengua, su organización y su relación con la montaña.
+
+Desde Neiva se toma la vía hacia La Plata, unos ciento veintiséis kilómetros, y luego se sigue por la ruta La Plata–Parque Arqueológico, unos treinta y seis kilómetros de carretera que no está pavimentada. El trayecto total dura aproximadamente tres horas y cuarenta minutos, y puede alargarse con la lluvia. El parque pertenece al municipio de Inzá, y desde allí hay transporte local hasta los sitios.
+
+La zona es de clima templado y de lluvias frecuentes, así que son útiles botas, impermeable y repelente. Los hipogeos pueden estar húmedos y resbaladizos, y el piso de las escaleras exige cuidado. Se prohíbe tocar las pinturas, usar flash y salir de los senderos señalizados. Contratar guías de la comunidad aporta ingresos a las familias locales y enriquece la comprensión del sitio.

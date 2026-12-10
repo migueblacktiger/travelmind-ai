@@ -1,0 +1,11 @@
+resumen: Pueblo santandereano de arquitectura en tierra, en la provincia de Guanentá, con calles de piedra, Camino Real a Guane y buena oferta de hospedaje y gastronomía.
+---
+Barichara es un municipio de la provincia de Guanentá, en Santander, que suele aparecer en las listas del pueblo más lindo de Colombia. Su fama se debe a la arquitectura en tierra, especialmente a la tapia pisada, una técnica de muros de tierra apisonada que aquí se conserva mejor que en casi cualquier otro lugar del país. Las casas blancas de aleros largos y las calles de piedra dan al pueblo un aire de calma que invita a caminar despacio.
+
+La tierra de la zona, que se usa para construir y para trabajar la artesanía, tiene un tono amarillento muy característico. Por eso a sus habitantes, que antiguamente caminaban sin calzado, se les apodó patiamarillos. La catedral de la Inmaculada Concepción, construida con la piedra de la región, domina la plaza principal, y desde los miradores del pueblo se ve el valle del río Suárez y el cañón del Chicamocha a lo lejos.
+
+En las últimas décadas, además de su arquitectura colonial y de sus oficios, como el tallado en piedra, el bordado y la cestería, Barichara ha ganado reconocimiento por su oferta hotelera y gastronómica en casas restauradas que respetan la uniformidad del trazado. De los alrededores del pueblo parte uno de los Caminos Reales de Santander, el que conduce a Guane, un caserío detenido en el tiempo que se puede recorrer caminando durante un par de horas entre muros de piedra.
+
+Por tierra se llega desde San Gil, a veintiún kilómetros, en un recorrido de aproximadamente media hora. San Gil se encuentra a unas dos horas y media de Bucaramanga por la vía que bordea el cañón del Chicamocha, y a unas cinco horas y media de Bogotá. Desde San Gil salen buses y taxis hacia Barichara durante todo el día.
+
+El clima es cálido y seco durante el día, y las noches son agradables. Se aconseja llevar sombrero, protector solar y calzado cómodo para las calles empedradas, que pueden resbalar después de la lluvia. En temporada alta el pueblo se llena, de modo que es mejor reservar alojamiento con tiempo y, si es posible, visitarlo entre semana, cuando las calles son más tranquilas.

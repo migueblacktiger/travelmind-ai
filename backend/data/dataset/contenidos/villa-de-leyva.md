@@ -1,0 +1,11 @@
+resumen: Pueblo patrimonio boyacense de plaza gigante y calles empedradas, con fósiles, pozos azules, la laguna de Iguaque y festivales de cometas, jazz y luces.
+---
+Villa de Leyva es uno de los municipios más característicos del centro de Colombia. Su plaza principal, con unos catorce mil metros cuadrados de empedrado, es una de las más grandes de América, y a su alrededor se levantan casas blancas de balcones de madera y patios con flores. Es pueblo patrimonio de Colombia y monumento nacional, y por su cercanía a Bogotá, a unas tres horas, es uno de los destinos preferidos para fines de semana y puentes festivos.
+
+Además de caminar por el centro histórico, hay atractivos científicos y de naturaleza. El Museo El Fósil conserva un ejemplar de reptil marino de hace millones de años, y el Centro de Investigaciones Paleontológicas explica cómo esta zona fue fondo de mar. Los Pozos Azules son pequeños cuerpos de agua de tono intenso en medio de un paisaje semidesértico, y la Laguna de Iguaque, en el santuario de flora y fauna del mismo nombre, tiene un valor especial para la tradición muisca, que la considera lugar de origen de la humanidad.
+
+El calendario del pueblo es muy animado. En agosto se celebra el Festival del Viento y las Cometas, cuando el cielo se llena de colores; en junio se realiza el Villa Jazz Festival, y en diciembre la Fiesta de las Luces marca el inicio de la temporada navideña. Las fechas exactas cambian cada año, de modo que si se viaja por un festival hay que confirmar la programación con anticipación y reservar con tiempo.
+
+Quienes quieren acercarse a la cultura local pueden participar en talleres de carranga, el género musical campesino de Boyacá, que organizan asociaciones del lugar, y en otras actividades de turismo comunitario. También hay rutas en bicicleta, cabalgatas y visitas a viñedos y fincas de la zona, ya que el clima seco permite cultivos poco comunes en otras regiones andinas.
+
+Desde Bogotá se llega por carretera hacia Tunja y después por la vía a Samacá, Sáchica y Villa de Leyva, en un recorrido de unas tres horas. El clima es templado y seco, con sol fuerte durante el día y noches frescas, por lo que conviene llevar protector solar, sombrero y una chaqueta. Para disfrutar las calles empedradas se aconseja usar calzado cómodo.

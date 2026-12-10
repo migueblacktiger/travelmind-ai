@@ -9,6 +9,7 @@
     <a href="#destinos" (click)="scrollTo('destinos')">Destinos</a>
     <a href="#como-funciona" (click)="scrollTo('como-funciona')">Cómo funciona</a>
     <a href="#asistente" (click)="scrollTo('asistente')">Asistente AI</a>
+    <a href="#explorador" (click)="scrollTo('explorador')">Búsqueda AI</a>
     <a href="#laboratorio" (click)="scrollTo('laboratorio')">MongoDB</a>
   </nav>
   <button class="header-cta" (click)="scrollTo('asistente')">Planear mi viaje <span>↗</span></button>
@@ -45,7 +46,7 @@
       <p class="muted">TravelMind AI te ayuda a encontrar la tuya con recomendaciones pensadas para tus intereses.</p>
       <a class="text-link" href="#asistente" (click)="scrollTo('asistente')">Conoce a tu copiloto <span>↗</span></a>
     </div>
-    <div class="stat-card"><span class="stat-icon">✳</span><strong>6</strong><span>destinos para inspirarte</span><small>Y muchos más por descubrir</small></div>
+    <div class="stat-card"><span class="stat-icon">✳</span><strong>{{ destinations.length }}</strong><span>destinos para inspirarte</span><small>Catálogo conectado a MongoDB</small></div>
   </section>
 
   <section class="destinations-section" id="destinos">
@@ -65,38 +66,37 @@
           <kbd>⌕</kbd>
         </label>
         <div class="category-pills" aria-label="Filtrar por categoría">
-          <button *ngFor="let category of categories" type="button" [class.active]="activeCategory === category" (click)="setCategory(category)">{{ category }}</button>
+          @for (category of categories; track category) {
+            <button type="button" [class.active]="activeCategory === category" (click)="setCategory(category)">{{ category }}</button>
+          }
         </div>
-        <div class="date-filters">
-          <label>Desde
-            <input type="date" [ngModel]="fechaDesde" (ngModelChange)="fechaDesde = $event; onFechaChange()" aria-label="Fecha desde">
-          </label>
-          <label>Hasta
-            <input type="date" [ngModel]="fechaHasta" (ngModelChange)="fechaHasta = $event; onFechaChange()" aria-label="Fecha hasta">
-          </label>
-          <small *ngIf="lastSearchOp">Operación MongoDB: {{ lastSearchOp }}</small>
-        </div>
+        @if (lastSearchOp) {
+          <small class="search-op">Operación MongoDB: {{ lastSearchOp }}</small>
+        }
       </div>
 
-      <div class="destination-grid" *ngIf="filteredDestinations.length; else emptyState">
-        <article class="destination-card" *ngFor="let destination of filteredDestinations; trackBy: trackById">
-          <div class="destination-photo">
-            <img [src]="destination.image" [alt]="destination.name" loading="lazy">
-            <span class="destination-tag">{{ destination.tag }}</span>
-            <button class="save-button" [class.saved]="savedIds.has(destination.id)" (click)="toggleSaved(destination.id)" [attr.aria-label]="savedIds.has(destination.id) ? 'Quitar de guardados' : 'Guardar destino'">{{ savedIds.has(destination.id) ? '♥' : '♡' }}</button>
-          </div>
-          <div class="destination-body">
-            <div class="destination-meta"><span>{{ destination.emoji }} {{ destination.category }}</span><span>◷ {{ destination.duration }}</span></div>
-            <h3>{{ destination.name }}</h3>
-            <div class="destination-region">{{ destination.region }}</div>
-            <p>{{ destination.description }}</p>
-            <button class="destination-link" (click)="exploreDestination(destination)">Descubrir destino <span>↗</span></button>
-          </div>
-        </article>
-      </div>
-      <ng-template #emptyState>
+      @if (filteredDestinations.length) {
+        <div class="destination-grid">
+          @for (destination of filteredDestinations; track trackById($index, destination)) {
+            <article class="destination-card">
+              <div class="destination-photo">
+                <img [src]="destination.image" [alt]="destination.name" loading="lazy">
+                <span class="destination-tag">{{ destination.tag }}</span>
+                <button class="save-button" [class.saved]="savedIds.has(destination.id)" (click)="toggleSaved(destination.id)" [attr.aria-label]="savedIds.has(destination.id) ? 'Quitar de guardados' : 'Guardar destino'">{{ savedIds.has(destination.id) ? '♥' : '♡' }}</button>
+              </div>
+              <div class="destination-body">
+                <div class="destination-meta"><span>{{ destination.emoji }} {{ destination.category }}</span><span>◷ {{ destination.duration }}</span></div>
+                <h3>{{ destination.name }}</h3>
+                <div class="destination-region">{{ destination.region }}</div>
+                <p>{{ destination.description }}</p>
+                <button class="destination-link" (click)="exploreDestination(destination)">Descubrir destino <span>↗</span></button>
+              </div>
+            </article>
+          }
+        </div>
+      } @else {
         <div class="empty-state"><span>⌕</span><h3>No encontramos ese destino</h3><p>Prueba con otra búsqueda o categoría.</p><button class="text-link" (click)="resetFilters()">Ver todos los destinos ↗</button></div>
-      </ng-template>
+      }
 
       <div class="destination-footer"><span><b>{{ filteredDestinations.length }}</b> destinos para inspirarte</span><span class="footer-note">Las mejores historias empiezan con curiosidad <span>✳</span></span></div>
     </div>
@@ -124,28 +124,75 @@
           <button class="chat-more" aria-label="Opciones">···</button>
         </div>
         <div class="chat-context"><span>✦</span> ASISTENTE DE VIAJES · COLOMBIA</div>
+        <div class="rag-controls">
+          <label>Estrategia de fragmentación
+            <select [(ngModel)]="ragStrategy" name="ragStrategy"><option value="fixed-size">Fixed-size</option><option value="sentence-aware">Sentence-aware</option><option value="semantic">Semantic</option></select>
+          </label>
+          <label>Categoría
+            <select [(ngModel)]="ragCategory" name="ragCategory">@for (category of categories; track category) {
+              <option [value]="category">{{ category }}</option>
+            }</select>
+          </label>
+          <label>Idioma
+            <select [(ngModel)]="ragLanguage" name="ragLanguage"><option value="es">Español</option><option value="en">Inglés</option></select>
+          </label>
+          <label>Resultados
+            <select [(ngModel)]="ragK" name="ragK"><option [ngValue]="3">3</option><option [ngValue]="5">5</option><option [ngValue]="6">6</option><option [ngValue]="8">8</option><option [ngValue]="10">10</option></select>
+          </label>
+        </div>
         <div class="chat-messages" aria-live="polite">
-          <div class="message-row" *ngFor="let message of messages" [class.user-row]="message.role === 'user'">
-            <div class="message-avatar" *ngIf="message.role === 'assistant'">✳</div>
-            <div class="message-bubble" [class.user-bubble]="message.role === 'user'">
-              <p>{{ message.text }}</p>
-              <div class="source-list" *ngIf="message.sources?.length">
-                <small>Fuentes consultadas</small>
-                <span *ngFor="let source of message.sources">↗ {{ source }}</span>
+          @for (message of messages; track message) {
+            <div class="message-row" [class.user-row]="message.role === 'user'">
+              @if (message.role === 'assistant') {
+                <div class="message-avatar">✳</div>
+              }
+              <div class="message-bubble" [class.user-bubble]="message.role === 'user'">
+                <p>{{ message.text }}</p>
+                @if (message.sources?.length) {
+                  <div class="source-list">
+                    <small>Fuentes recuperadas</small>
+                    @for (source of message.sources; track source) {
+                      <span>↗ {{ source }}</span>
+                    }
+                  </div>
+                }
+                @if (message.evidence?.length) {
+                  <div class="evidence-list">
+                    @for (evidence of message.evidence; track evidence) {
+                      <details>
+                        <summary>[{{ evidence.citada ? 'Citada' : 'Fuente' }}] {{ evidence.titulo }} · {{ evidence.estrategia }}</summary>
+                        <p>{{ evidence.fragmento }}</p>
+                        @if (evidence.score !== undefined) {
+                          <small>Relevancia: {{ evidence.score | number:'1.2-3' }}</small>
+                        }
+                        @if (evidence.rerank_score !== undefined) {
+                          <small>Re-ranking híbrido: {{ evidence.rerank_score | number:'1.4-4' }}</small>
+                        }
+                      </details>
+                    }
+                  </div>
+                }
+                @if (message.meta) {
+                  <small class="message-meta">{{ message.meta }}</small>
+                }
               </div>
             </div>
-          </div>
-          <div class="message-row" *ngIf="chatLoading">
-            <div class="message-avatar">✳</div>
-            <div class="message-bubble typing"><span></span><span></span><span></span> <small>Buscando ideas...</small></div>
-          </div>
+          }
+          @if (chatLoading) {
+            <div class="message-row">
+              <div class="message-avatar">✳</div>
+              <div class="message-bubble typing"><span></span><span></span><span></span> <small>Buscando ideas...</small></div>
+            </div>
+          }
         </div>
-        <div class="suggestion-area" *ngIf="messages.length === 1">
-          <small>PRUEBA PREGUNTANDO</small>
-          <button (click)="askSuggestion('¿Qué puedo hacer en el Eje Cafetero en 3 días?')">☕ Un plan por el Eje Cafetero <span>↗</span></button>
-          <button (click)="askSuggestion('Busco destinos de playa y naturaleza en Colombia')">🏝️ Playas y naturaleza <span>↗</span></button>
-          <button (click)="askSuggestion('¿Qué destino recomiendas para viajar con poco presupuesto?')">✧ Viajar con poco presupuesto <span>↗</span></button>
-        </div>
+        @if (messages.length === 1) {
+          <div class="suggestion-area">
+            <small>PRUEBA PREGUNTANDO</small>
+            @for (s of chatSuggestions; track s.pregunta) {
+              <button type="button" (click)="askSuggestion(s.pregunta)">{{ s.icon }} {{ s.label }} <span>↗</span></button>
+            }
+          </div>
+        }
         <form class="chat-composer" (ngSubmit)="sendMessage()">
           <input name="chatInput" [(ngModel)]="chatInput" placeholder="Escribe tu pregunta aquí..." [disabled]="chatLoading" aria-label="Escribe tu pregunta">
           <button type="submit" [disabled]="!chatInput.trim() || chatLoading" aria-label="Enviar pregunta">↗</button>
@@ -155,61 +202,148 @@
     </div>
   </section>
 
+  <section class="ai-explorer section-wrap" id="explorador">
+    <div class="section-top">
+      <div><div class="eyebrow"><span class="eyebrow-line"></span> EXPLORACIÓN INTELIGENTE</div><h2>Busca más allá<br>de las <em>palabras.</em></h2></div>
+      <p class="section-description">Prueba la recuperación semántica y la búsqueda visual multimodal conectadas directamente con los modelos y colecciones del backend.</p>
+    </div>
+    <div class="explorer-grid">
+      <article class="explorer-card">
+        <div class="explorer-card-heading"><span>01 · VECTOR SEARCH</span><h3>Búsqueda semántica</h3><p>Encuentra fragmentos por significado o por coincidencia textual.</p></div>
+        <form (ngSubmit)="runSemanticSearch()" class="explorer-form">
+          <textarea name="semanticQuery" [(ngModel)]="semanticQuery" rows="3" placeholder="Ej. lugares de montaña con lagunas y senderismo"></textarea>
+          <div class="explorer-options">
+            <label>Modo <select [(ngModel)]="searchMode" name="searchMode"><option value="vectorial">Vectorial</option><option value="texto">Texto</option></select></label>
+            <label>Idioma <select [(ngModel)]="ragLanguage" name="ragLanguage"><option value="es">Español</option><option value="en">Inglés</option></select></label>
+          </div>
+          <button class="button button-dark" type="submit" [disabled]="!semanticQuery.trim() || semanticLoading">{{ semanticLoading ? 'Buscando…' : 'Buscar fragmentos ↗' }}</button>
+        </form>
+        @if (semanticNotice) {
+          <p class="inline-notice">{{ semanticNotice }}</p>
+        }
+        @if (semanticResults.length) {
+          <div class="retrieved-chunks">
+            @for (chunk of semanticResults; track chunk) {
+              <article><div><b>{{ chunk.documento?.titulo || 'Documento' }}</b><small>{{ chunk.estrategia_chunking }} · chunk {{ chunk.chunk_index }} · {{ chunk.score | number:'1.2-3' }}</small></div><p>{{ chunk.chunk_texto }}</p></article>
+            }
+          </div>
+        }
+      </article>
+      <article class="explorer-card">
+        <div class="explorer-card-heading"><span>02 · CLIP SEARCH</span><h3>Búsqueda multimodal</h3><p>Busca imágenes de destinos mediante una descripción o una fotografía de referencia.</p></div>
+        <form (ngSubmit)="runImageSearch()" class="explorer-form">
+          <textarea name="imageQuery" [(ngModel)]="imageQuery" rows="2" placeholder="Ej. cascada rodeada de bosque tropical"></textarea>
+          <label class="upload-zone"> <span>＋</span><b>{{ imageFile?.name || 'También puedes cargar una imagen' }}</b><small>JPEG, PNG o WebP · máximo 5 MB</small><input type="file" accept="image/jpeg,image/png,image/webp" (change)="onImageSelected($event)"></label>
+          @if (imagePreview) {
+            <img class="image-preview" [src]="imagePreview" alt="Vista previa de la imagen seleccionada">
+          }
+          <button class="button button-dark" type="submit" [disabled]="(!imageFile && !imageQuery.trim()) || imageLoading">{{ imageLoading ? 'Analizando…' : 'Encontrar imágenes ↗' }}</button>
+        </form>
+        @if (imageNotice) {
+          <p class="inline-notice">{{ imageNotice }}</p>
+        }
+        @if (imageResults.length) {
+          <div class="image-results">@for (result of imageResults; track result) {
+            <article><img [src]="result.url" [alt]="result.documento?.titulo || 'Destino colombiano'"><div><b>{{ result.documento?.titulo }}</b><small>{{ result.documento?.region }} · {{ result.score | number:'1.2-3' }}</small><p>{{ result.descripcion }}</p><small>{{ result.etiquetas?.join(' · ') }}</small></div></article>
+          }</div>
+        }
+      </article>
+    </div>
+  </section>
+
   <section class="lab-section" id="laboratorio">
     <div class="section-wrap">
       <div class="section-top">
         <div>
-          <div class="eyebrow"><span class="eyebrow-line"></span> ENTREGA 1 · MONGODB</div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> MONGODB · ESQUEMA Y EXPERIMENTO</div>
           <h2>Esquema, historial<br>y <em>chunks.</em></h2>
         </div>
-        <p class="section-description">Vista del cluster Atlas: validadores, índices, historial embebido del usuario demo y fragmentos con estrategia de chunking.</p>
+        <p class="section-description">Vista de la base de datos: validadores, índices, historial embebido del usuario demo y fragmentos con estrategia de chunking.</p>
       </div>
       <div class="lab-tabs">
         <button type="button" [class.active]="labTab === 'esquema'" (click)="setLabTab('esquema')">Esquema</button>
         <button type="button" [class.active]="labTab === 'historial'" (click)="setLabTab('historial')">Historial</button>
         <button type="button" [class.active]="labTab === 'chunks'" (click)="setLabTab('chunks')">Chunks</button>
+        <button type="button" [class.active]="labTab === 'metricas'" (click)="setLabTab('metricas')">Métricas</button>
+        <button type="button" [class.active]="labTab === 'experimentos'" (click)="setLabTab('experimentos')">Experimentos</button>
       </div>
-
-      <div class="lab-panel" *ngIf="labTab === 'esquema'">
-        <article class="lab-card" *ngFor="let col of schemaCollections">
-          <h3>{{ col.coleccion }}</h3>
-          <p>Índices en Atlas</p>
-          <ul>
-            <li *ngFor="let idx of col.indices">{{ idx }}</li>
-          </ul>
-          <small>{{ col.validator ? 'Schema validation activa' : 'Sin validador' }}</small>
-        </article>
-        <p class="lab-empty" *ngIf="!schemaCollections.length">El esquema se carga desde GET /esquema cuando la API está activa.</p>
+      @if (labTab === 'esquema') {
+        <div class="lab-panel">
+          @for (col of schemaCollections; track col) {
+            <article class="lab-card"><h3>{{ col.coleccion }}</h3><p>Índices en MongoDB</p><ul>@for (idx of col.indices; track idx) {
+            <li>{{ idx }}</li>
+            }</ul><small>{{ col.validator ? 'Schema validation activa' : 'Sin validador declarado' }}</small></article>
+          }
+          @if (!schemaCollections.length) {
+            <p class="lab-empty">El esquema se carga desde GET /esquema cuando la API está activa.</p>
+          }
+        </div>
+      }
+      @if (labTab === 'historial') {
+        <div class="lab-panel lab-history">
+          <div class="history-toolbar">@if (historyUser) {
+            <p class="lab-user"><b>{{ historyUser }}</b> · {{ historyEmail }}</p>
+            }@if (users.length) {
+            <label>Usuario <select [ngModel]="historyEmail" (ngModelChange)="selectHistoryUser($event)">@for (user of users; track user) {
+              <option [value]="user.correo">{{ user.nombre }} · {{ user.correo }}</option>
+            }</select></label>
+          }</div>
+          <ul>@for (item of historyItems; track item) {
+            <li><span>{{ item.endpoint }}</span><strong>{{ item.pregunta }}</strong><small>{{ item.fecha | date:'short' }}</small></li>
+          }</ul>
+          @if (!historyItems.length) {
+            <p class="lab-empty">Aún no hay consultas registradas para este usuario.</p>
+          }
+        </div>
+      }
+      @if (labTab === 'chunks') {
+        <div class="lab-panel">
+          <div class="chunk-toolbar"><label>Estrategia <select [ngModel]="chunkFilter" (ngModelChange)="changeChunkFilter($event)"><option value="todas">Todas</option><option value="fixed-size">Fixed-size</option><option value="sentence-aware">Sentence-aware</option><option value="semantic">Semantic</option></select></label><strong>{{ chunkCount }} fragmentos mostrados</strong></div>
+          @for (chunk of chunks; track chunk) {
+            <article class="chunk-row"><div><b>{{ chunk.doc_id }}</b><small>{{ chunk.estrategia_chunking }} · fragmento {{ chunk.chunk_index }} · {{ chunk.modelo }}</small></div><p>{{ chunk.chunk_texto }}</p></article>
+          }
+          @if (!chunks.length) {
+            <p class="lab-empty">No hay chunks para el filtro seleccionado.</p>
+          }
+        </div>
+      }
+      @if (labTab === 'metricas') {
+        <div class="lab-panel stats-panel">
+          <h3>Comparación de estrategias de chunking</h3>
+          <div class="stats-grid">@for (stat of chunkStats; track stat) {
+            <article class="lab-card"><h3>{{ stat.estrategia_chunking }}</h3><strong class="lab-stat">{{ stat.n_chunks }}</strong><small>chunks · {{ stat.n_documentos }} documentos</small><p>Promedio: {{ stat.tokens_medios }} tokens · {{ stat.long_media_caracteres }} caracteres</p><small>Rango de tokens: {{ stat.tokens_min }}–{{ stat.tokens_max }}</small></article>
+          }</div>
+          <h3>Documentos por categoría e idioma</h3>
+          <div class="stats-grid">@for (stat of documentStats; track stat) {
+            <article class="lab-card"><h3>{{ stat.categoria }}</h3><strong class="lab-stat">{{ stat.n_documentos }}</strong><small>{{ stat.idioma }} · longitud media {{ stat.long_media_caracteres }} caracteres</small></article>
+          }</div>
+          @if (!chunkStats.length && !documentStats.length) {
+            <p class="lab-empty">Las métricas se cargan desde los endpoints de agregación.</p>
+          }
+        </div>
+      }
+      @if (labTab === 'experimentos') {
+        <div class="lab-panel">
+          @for (experiment of experiments; track experiment) {
+            <article class="experiment-row"><div><b>{{ experiment.nombre }}</b><small>{{ experiment.estrategia_chunking }} · {{ experiment.fecha | date:'mediumDate' }}</small></div>@if (experiment.metricas) {
+            <p>{{ experiment.metricas | json }}</p>
+            }@for (test of experiment.consultas; track test) {
+            <div><strong>{{ test.pregunta }}</strong><small>Calidad: {{ test.calidad ?? 'Sin calificar' }} · score: {{ test.mejor_score ?? '—' }}</small><p>{{ test.observacion }}</p></div>
+          }</article>
+        }
+        @if (!experiments.length) {
+          <p class="lab-empty">Aún no hay resultados registrados en la colección experimentos. Ejecuta los scripts de experimento del backend para poblarla.</p>
+        }
       </div>
+    }
+  </div>
+</section>
 
-      <div class="lab-panel lab-history" *ngIf="labTab === 'historial'">
-        <p class="lab-user" *ngIf="historyUser"><b>{{ historyUser }}</b> · {{ historyEmail }}</p>
-        <ul>
-          <li *ngFor="let item of historyItems">
-            <span>{{ item.endpoint }}</span>
-            <strong>{{ item.pregunta }}</strong>
-            <small>{{ item.fecha | date:'short' }}</small>
-          </li>
-        </ul>
-        <p class="lab-empty" *ngIf="!historyItems.length">Aún no hay consultas registradas. Busca un destino o usa el asistente.</p>
-      </div>
-
-      <div class="lab-panel" *ngIf="labTab === 'chunks'">
-        <article class="lab-card">
-          <h3>{{ chunkStrategy }}</h3>
-          <p>Estrategia sembrada en Entrega 1</p>
-          <strong class="lab-stat">{{ chunkCount }}</strong>
-          <small>chunks sin embedding visible (384 dimensiones en Atlas)</small>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="closing section-wrap">
-    <div class="closing-mark">✳</div>
-    <div><div class="eyebrow">EL VIAJE ES TUYO</div><h2>Sal a descubrir lo <em>extraordinario.</em></h2></div>
-    <button class="button button-dark" (click)="scrollTo('destinos')">Encuentra tu destino <span>↗</span></button>
-  </section>
+<section class="closing section-wrap">
+  <div class="closing-mark">✳</div>
+  <div><div class="eyebrow">EL VIAJE ES TUYO</div><h2>Sal a descubrir lo <em>extraordinario.</em></h2></div>
+  <button class="button button-dark" (click)="scrollTo('destinos')">Encuentra tu destino <span>↗</span></button>
+</section>
 </main>
 
 <footer class="site-footer">

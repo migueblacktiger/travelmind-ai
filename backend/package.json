@@ -5,13 +5,34 @@
   "type": "module",
   "scripts": {
     "start": "node src/server.js",
-    "init": "node scripts/init.js --reset"
+    "init": "node scripts/init.js",
+    "ingest": "node scripts/ingest.js",
+    "embed:images": "node scripts/embed-images.js",
+    "test:embeddings": "node scripts/test-embeddings.js",
+    "build:chunks": "node scripts/build-chunks.js",
+    "vector-indexes": "node scripts/create-vector-indexes.js",
+    "test:chunking": "node scripts/test-chunking.js",
+    "dataset:apply": "node scripts/apply-contenidos.js",
+    "dataset:validate": "node scripts/validate-dataset.js",
+    "experimento": "node scripts/experimento.js",
+    "experimento:informe": "node scripts/experimento-informe.js",
+    "test:experimento": "node scripts/test-experimento.js",
+    "eval:validar": "python eval/run_ragas.py --validar",
+    "eval": "python eval/run_ragas.py",
+    "demo": "node scripts/demo.js"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "mongodb": "^6.16.0",
-    "mongodb-memory-server": "^10.1.4"
+    "mongodb": "^7.9.0",
+    "mongodb-memory-server": "^12.0.0",
+    "multer": "^2.0.0",
+    "swagger-ui-express": "^5.0.1",
+    "yaml": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }
